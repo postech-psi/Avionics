@@ -1,0 +1,1540 @@
+[SDCARD] bus=SDMMC fs=exFAT capacity_MiB=lu
+[SYS] SD BIN file=flight_006.bin (100
+[INIT] SD write/sync/readback OK; waiting for sensor samples
+[INIT] M4 RENEW
+[SD] READY n=0 bytes=42 age=0 drop=0
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=298 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=362 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=426 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=490 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[3230] [INIT] HELLO_GROUND
+[3230] [INIT] RENEWAL 20261126: tailfin +30deg PID, IMU mount fix, fin wiring map + BIN
+[3230] [MODE] FLIGHT: tailfin ascent/vz/q>=50Pa; FSM/chute ON
+[3230] [MODE] force deploy timer=14s [SD] READY n=0 bytes=1068 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 fi[SD] READY n=0 bytes=1302 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 fi[9255] [CAL] IMU gyro zero (5s) - KEEP STILL
+[SD] READY n=0 bytes=1520 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=1585 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=1651 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=1717 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[13255] [CAL] IMU gyro zero done
+[SD] READY n=0 bytes=1823 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[14255] [ZERO] IMU pos/vel reset
+[SD] READY n=0 bytes=1929 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[14755] [CAL] IMU magnetometer (15s) - ROTATE ALL DIRECTIONS
+[SD] READY n=0 bytes=2063 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=2129 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=2195 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=2261 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=2327 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=2393 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=2459 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=2525 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=2591 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=2657 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=2723 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=2789 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=2855 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=2921 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=2987 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=3053 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[30755] [CAL] IMU magnetometer done (resp: none)
+[SD] READY n=0 bytes=3175 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[31758] [ZERO] Baro ground reference (6s)...
+[SD] READY n=0 bytes=3293 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=3416 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=6050 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=8860 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=11644 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=14501 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=17296 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] READY n=0 bytes=20029 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[38771] [ZERO] samples=271 reject=0 min=1015.45 max=1015.51 spread=0.06 hPa
+[38771] [ZERO] Ground reference set: 1015.48 hPa
+[SD] READY n=0 bytes=20607 age=0 drop=0/0 file=6
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[0] [ZERO] mission clock start (boot +39771ms)
+[0] [STATE] PRELAUNCH
+[1] [TAILFIN] Four PWM outputs ready
+[1] [TAILFIN] fin3,4,5,6 -> D5,D4,D6,D3; fin3 at 30.0deg from IMU +X, CCW
+[1] [TAILFIN] pwm= order is fin3,fin4,fin5,fin6 (physical position, not header)
+[4] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=9 bytes=21918 age=0 drop=0/0 file=6
+[205] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[405] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[606] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[806] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[1016] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=88 bytes=30262 age=197 drop=0/0 file=6
+[1216] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[1416] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[1626] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[1826] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[1966] [ZERO] Baro cadence: n=100 mean=19.63ms (UKF assumes 20.00) OK
+[2026] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=188 bytes=40822 age=163 drop=0/0 file=6
+[2236] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[2436] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[2646] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[2846] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[3046] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=288 bytes=51463 age=167 drop=0/0 file=6
+[3256] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[3456] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.6 pwm=1500,1682,1615,1627
+[3666] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[3866] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=388 bytes=62010 age=149 drop=0/0 file=6
+[4066] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[4276] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[4476] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[4686] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.6 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[4886] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=488 bytes=72409 age=122 drop=0/0 file=6
+[5086] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[5296] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[5496] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[5696] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[5906] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[SD] RECORDING n=588 bytes=82968 age=107 drop=0/0 file=6
+[6106] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[6316] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[6516] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[6716] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[6926] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=688 bytes=93516 age=86 drop=0/0 file=6
+[7126] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[7336] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[7536] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[7736] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[7946] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=788 bytes=104076 age=67 drop=0/0 file=6
+[8146] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[8356] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[8556] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[8756] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=888 bytes=114637 age=43 drop=0/0 file=6
+[8966] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[9166] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[9376] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[9576] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[9776] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=988 bytes=125186 age=27 drop=0/0 file=6
+[9986] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[10186] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[10386] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[10596] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[10796] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=1088 bytes=135747 age=1 drop=0/0 file=6
+[11006] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[11206] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[11416] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[11616] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[11816] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=1168 bytes=144213 age=189 drop=0/0 file=6
+[12026] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[12226] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[12426] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[12636] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[12836] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=1268 bytes=154784 age=165 drop=0/0 file=6
+[13046] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[13246] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[13446] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[13656] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=1368 bytes=165357 age=149 drop=0/0 file=6
+[13856] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[14066] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[14266] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[14466] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[14676] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=1469 bytes=176015 age=119 drop=0/0 file=6
+[14876] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[15086] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[15286] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[15486] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[15696] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=1569 bytes=186418 age=98 drop=0/0 file=6
+[15896] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[16096] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[16306] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[16506] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[16716] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=1668 bytes=196887 age=84 drop=0/0 file=6
+[16916] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[17116] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[17326] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[17526] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[17736] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=1768 bytes=207455 age=67 drop=0/0 file=6
+[17936] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[18136] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[18346] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[18546] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=1868 bytes=218025 age=44 drop=0/0 file=6
+[18756] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[18956] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[19156] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[19366] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[19566] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=1968 bytes=228593 age=27 drop=0/0 file=6
+[19766] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[19976] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[20176] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[20386] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[20586] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=2068 bytes=239175 age=2 drop=0/0 file=6
+[20786] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[20996] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.6 pwm=1500,1682,1615,1627
+[21196] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[21406] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.7 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[21606] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=2148 bytes=247646 age=190 drop=0/0 file=6
+[21806] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[22016] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[22216] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[22426] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[22626] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=2248 bytes=258211 age=166 drop=0/0 file=6
+[22826] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[23036] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[23236] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[23436] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=2348 bytes=268778 age=150 drop=0/0 file=6
+[23646] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[23846] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[24056] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[24256] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[24456] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=2448 bytes=279342 age=125 drop=0/0 file=6
+[24666] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[24866] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[25076] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[25276] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[25476] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=2549 bytes=289998 age=102 drop=0/0 file=6
+[25686] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[25886] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[26096] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[26296] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[26496] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[SD] RECORDING n=2648 bytes=300314 age=78 drop=0/0 file=6
+[26706] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[26906] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[27116] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[27316] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[27516] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=2748 bytes=310886 age=67 drop=0/0 file=6
+[27726] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[27926] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[28136] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[28336] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[28536] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.8 pwm=1500,1682,1615,1627
+[SD] RECORDING n=2848 bytes=321462 age=44 drop=0/0 file=6
+[28746] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[28946] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[29146] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[29356] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=2948 bytes=332022 age=26 drop=0/0 file=6
+[29556] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[29766] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.7 pwm=1500,1682,1615,1627
+[29966] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[30166] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[30376] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=3048 bytes=342588 age=2 drop=0/0 file=6
+[30576] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[30786] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[30986] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[31186] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[31396] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.6 pwm=1500,1682,1615,1627
+[SD] RECORDING n=3128 bytes=351053 age=191 drop=0/0 file=6
+[31596] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[31796] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[32006] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[32206] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[32416] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=3228 bytes=361626 age=168 drop=0/0 file=6
+[32616] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[32816] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[33026] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[33226] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[33436] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[SD] RECORDING n=3328 bytes=372197 age=158 drop=0/0 file=6
+[33636] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[33836] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[34046] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[34246] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=3428 bytes=382760 age=133 drop=0/0 file=6
+[34456] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[34656] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[34856] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[35066] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[35266] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[SD] RECORDING n=3528 bytes=393335 age=108 drop=0/0 file=6
+[35476] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[35676] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[35876] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[36086] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[36286] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=3629 bytes=403999 age=74 drop=0/0 file=6
+[36496] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[36696] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[36896] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[37106] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[37306] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=3728 bytes=414306 age=68 drop=0/0 file=6
+[37516] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[37716] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[37916] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[38126] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[38326] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=3828 bytes=424874 age=44 drop=0/0 file=6
+[38536] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[38736] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[38936] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[39146] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=3928 bytes=435452 age=26 drop=0/0 file=6
+[39346] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[39556] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[39756] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[39956] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[40166] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=4028 bytes=446022 age=3 drop=0/0 file=6
+[40366] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[40576] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[40776] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[40976] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[41186] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=4108 bytes=454489 age=190 drop=0/0 file=6
+[41386] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[41596] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[41796] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[41996] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[42206] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=4208 bytes=465062 age=167 drop=0/0 file=6
+[42406] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[42616] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[42816] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[43016] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[43226] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=4309 bytes=475726 age=147 drop=0/0 file=6
+[43426] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[43636] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[43836] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[44036] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=4408 bytes=486198 age=126 drop=0/0 file=6
+[44246] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[44446] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[44656] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[44856] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[45056] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=4509 bytes=496866 age=104 drop=0/0 file=6
+[45266] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[45466] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[45676] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[45876] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[46076] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=4609 bytes=507435 age=76 drop=0/0 file=6
+[46286] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[46486] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[46696] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[46896] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[47096] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=4709 bytes=517843 age=60 drop=0/0 file=6
+[47306] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[47506] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[47716] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[47916] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[48116] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=4808 bytes=528312 age=44 drop=0/0 file=6
+[48326] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[48526] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[48736] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[48936] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=1.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=4909 bytes=538969 age=26 drop=0/0 file=6
+[49136] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[49346] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[49546] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[49756] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[49956] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=5009 bytes=549541 age=2 drop=0/0 file=6
+[50156] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[50366] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[50566] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[50776] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[50976] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=5088 bytes=557913 age=190 drop=0/0 file=6
+[51176] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[51386] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[51586] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[51796] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[52406] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[52606] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[52816] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[53016] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=5288 bytes=579039 age=150 drop=0/0 file=6
+[53216] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[53426] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[53626] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[53836] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=5388 bytes=589602 age=126 drop=0/0 file=6
+[54036] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[54236] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[54446] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[54646] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[54856] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=5488 bytes=600173 age=109 drop=0/0 file=6
+[55056] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[55256] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[55466] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[55666] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[55876] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.6 pwm=1500,1682,1615,1627
+[SD] RECORDING n=5589 bytes=610841 age=76 drop=0/0 file=6
+[56076] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[56276] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[56486] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[56686] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[56896] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=5689 bytes=621249 age=56 drop=0/0 file=6
+[57096] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[57296] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[57506] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[57706] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[57916] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=5788 bytes=631722 age=44 drop=0/0 file=6
+[58116] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[58316] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[58526] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[58726] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[SD] RECORDING n=5888 bytes=642284 age=29 drop=0/0 file=6
+[58936] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[59136] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[59336] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[59546] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[59746] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=5988 bytes=652843 age=5 drop=0/0 file=6
+[59946] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[60156] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[60356] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[60566] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[60766] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=6068 bytes=661311 age=190 drop=0/0 file=6
+[60966] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[61176] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[61376] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[61586] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[61786] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=6168 bytes=671875 age=166 drop=0/0 file=6
+[61986] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[62196] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[62396] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[62606] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[62806] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=6268 bytes=682443 age=148 drop=0/0 file=6
+[63006] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[63216] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[63416] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[63626] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[SD] RECORDING n=6368 bytes=693009 age=124 drop=0/0 file=6
+[63826] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[64026] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[64236] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[64436] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[64646] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=6468 bytes=703581 age=107 drop=0/0 file=6
+[64846] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[65046] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[65256] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[65456] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[65666] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=6568 bytes=714153 age=83 drop=0/0 file=6
+[65866] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[66066] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[66276] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[66476] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[66686] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=6669 bytes=724818 age=58 drop=0/0 file=6
+[66886] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[67086] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[67296] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[67496] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[67706] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=6768 bytes=735124 age=43 drop=0/0 file=6
+[67906] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[68106] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[68316] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[68516] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=6868 bytes=745689 age=27 drop=0/0 file=6
+[68726] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[68926] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[69126] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[69336] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[69536] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=6968 bytes=756264 age=2 drop=0/0 file=6
+[69746] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[69946] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[70146] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[70356] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.6 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[70556] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=7048 bytes=764730 age=189 drop=0/0 file=6
+[70766] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[70966] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[71166] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[71376] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[71576] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=7148 bytes=775294 age=166 drop=0/0 file=6
+[71786] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[71986] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[72186] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[72396] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[72596] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=7248 bytes=785858 age=151 drop=0/0 file=6
+[72806] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[73006] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[73206] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.6 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[73416] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[73616] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=7348 bytes=796424 age=128 drop=0/0 file=6
+[73826] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[74026] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[74226] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[74436] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=7448 bytes=806998 age=110 drop=0/0 file=6
+[74636] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[74846] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[75046] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[75246] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[75456] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=7548 bytes=817560 age=86 drop=0/0 file=6
+[75656] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[75866] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[76066] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[76266] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[76476] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=7649 bytes=828218 age=61 drop=0/0 file=6
+[76676] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[76886] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[77086] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[77286] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[77496] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=7748 bytes=838536 age=38 drop=0/0 file=6
+[77696] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[77906] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[78106] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[78306] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[78516] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=7848 bytes=849109 age=32 drop=0/0 file=6
+[78716] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[78926] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[79126] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[79336] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.7 pwm=1500,1682,1615,1627
+[SD] RECORDING n=7948 bytes=859670 age=9 drop=0/0 file=6
+[79536] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[79736] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[79946] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[80146] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[80356] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=8028 bytes=868134 age=193 drop=0/0 file=6
+[80556] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[80756] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[80966] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[81166] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[81376] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=8128 bytes=878698 age=168 drop=0/0 file=6
+[81576] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[81776] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[81986] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[82186] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[82396] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=8228 bytes=889266 age=152 drop=0/0 file=6
+[82596] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[82796] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[83006] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[83206] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[83416] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=8328 bytes=899830 age=130 drop=0/0 file=6
+[83616] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[83816] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[84026] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[84226] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=8428 bytes=910402 age=109 drop=0/0 file=6
+[84436] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[84636] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[84836] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[85046] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[85246] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=8528 bytes=920976 age=87 drop=0/0 file=6
+[85456] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[85656] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[85856] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[86066] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[86266] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=8628 bytes=931539 age=67 drop=0/0 file=6
+[86476] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[86676] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[86876] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.6 pwm=1500,1682,1615,1627
+[87086] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[87286] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=8729 bytes=942205 age=34 drop=0/0 file=6
+[87496] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[87696] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[87896] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[88106] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[88306] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=8828 bytes=952515 age=27 drop=0/0 file=6
+[88516] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[88716] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[88916] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[89126] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=8928 bytes=963078 age=2 drop=0/0 file=6
+[89326] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[89536] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[89736] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[89936] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[90146] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=9008 bytes=971546 age=191 drop=0/0 file=6
+[90346] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[90556] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[90756] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[90956] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[91166] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=9108 bytes=982108 age=168 drop=0/0 file=6
+[91366] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[91576] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[91776] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[91976] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[92186] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=9208 bytes=992682 age=149 drop=0/0 file=6
+[92386] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[92596] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[92796] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[93006] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[93206] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=9308 bytes=1003256 age=127 drop=0/0 file=6
+[QSPI] STARTING n=0 bytes=0 drop=0 file=-1 stop=none
+[93406] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] ARMED n=0 bytes=8 drop=0 file=2 stop=none
+[93616] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=20 bytes=2104 drop=0 file=2 stop=none
+[93816] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[94026] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=9408 bytes=1013817 age=109 drop=0/0 file=6
+[94226] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[94426] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[94636] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=101 bytes=10666 drop=0 file=2 stop=none
+[94836] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[95046] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=9508 bytes=1024382 age=86 drop=0/0 file=6
+[95246] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[95446] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[95656] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=188 bytes=19813 drop=0 file=2 stop=none
+[95856] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[96066] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=9608 bytes=1034956 age=68 drop=0/0 file=6
+[96266] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[96466] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[96676] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=298 bytes=31515 drop=0 file=2 stop=none
+[96876] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[97086] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=9709 bytes=1045617 age=33 drop=0/0 file=6
+[97286] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[97486] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[97696] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=392 bytes=41339 drop=0 file=2 stop=none
+[97896] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[98106] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=9808 bytes=1055925 age=27 drop=0/0 file=6
+[98306] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[98506] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=477 bytes=50287 drop=0 file=2 stop=none
+[98716] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[98916] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=1.4 pwm=1500,1682,1615,1627
+[SD] RECORDING n=9908 bytes=1066485 age=2 drop=0/0 file=6
+[99126] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[99326] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[99536] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=585 bytes=61780 drop=0 file=2 stop=none
+[99736] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[99936] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.6 pwm=1500,1682,1615,1627
+[SD] RECORDING n=9989 bytes=1075045 age=186 drop=0/0 file=6
+[100146] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[100346] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[100556] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=697 bytes=73519 drop=0 file=2 stop=none
+[100756] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[100956] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[SD] RECORDING n=10088 bytes=1085533 age=165 drop=0/0 file=6
+[101166] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[101366] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[101576] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=768 bytes=81128 drop=0 file=2 stop=none
+[101776] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[101976] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=10188 bytes=1096117 age=151 drop=0/0 file=6
+[102186] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[102386] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[102596] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=880 bytes=92880 drop=0 file=2 stop=none
+[102796] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[102996] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=10288 bytes=1106707 age=125 drop=0/0 file=6
+[103206] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[103406] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=993 bytes=104889 drop=0 file=2 stop=none
+[103616] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[103816] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=10388 bytes=1117287 age=110 drop=0/0 file=6
+[104016] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[104226] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[104426] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=1081 bytes=114141 drop=0 file=2 stop=none
+[104636] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[104836] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=10488 bytes=1127861 age=85 drop=0/0 file=6
+[105036] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[105246] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[105446] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=1169 bytes=123392 drop=0 file=2 stop=none
+[105656] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[105856] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[SD] RECORDING n=10588 bytes=1138444 age=67 drop=0/0 file=6
+[106056] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[106266] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[106466] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=1279 bytes=135101 drop=0 file=2 stop=none
+[106676] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[106876] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=10689 bytes=1149114 age=37 drop=0/0 file=6
+[107086] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[107286] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[107486] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=1385 bytes=146258 drop=0 file=2 stop=none
+[107696] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[107896] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[SD] RECORDING n=10788 bytes=1159432 age=20 drop=0/0 file=6
+[108106] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[108306] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=1449 bytes=153021 drop=0 file=2 stop=none
+[108506] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[108716] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=10888 bytes=1170005 age=2 drop=0/0 file=6
+[108916] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[109126] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[109326] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=1561 bytes=164919 drop=0 file=2 stop=none
+[109526] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[109736] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[SD] RECORDING n=10969 bytes=1178584 age=186 drop=0/0 file=6
+[109936] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[110146] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[110346] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=1657 bytes=174957 drop=0 file=2 stop=none
+[110546] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[110756] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=11069 bytes=1189166 age=165 drop=0/0 file=6
+[110956] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[111166] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[111366] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=1769 bytes=186861 drop=0 file=2 stop=none
+[111566] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[111776] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=11168 bytes=1199653 age=148 drop=0/0 file=6
+[111976] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[112186] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[112386] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=1861 bytes=196505 drop=0 file=2 stop=none
+[112586] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[112796] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=11269 bytes=1210324 age=125 drop=0/0 file=6
+[112996] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[113206] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=1964 bytes=207370 drop=0 file=2 stop=none
+[113406] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[113616] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=11369 bytes=1220898 age=107 drop=0/0 file=6
+[113816] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[114016] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[114226] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=2057 bytes=217267 drop=0 file=2 stop=none
+[114426] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[114636] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=11468 bytes=1231373 age=82 drop=0/0 file=6
+[114836] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[115036] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[115246] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=2161 bytes=228226 drop=0 file=2 stop=none
+[115446] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[115656] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=11569 bytes=1242051 age=68 drop=0/0 file=6
+[115856] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[116056] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[116266] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=2248 bytes=237386 drop=0 file=2 stop=none
+[116466] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[116676] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=11669 bytes=1252628 age=37 drop=0/0 file=6
+[116876] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[117086] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[117286] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=2338 bytes=246997 drop=0 file=2 stop=none
+[117486] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[117696] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=11769 bytes=1263051 age=17 drop=0/0 file=6
+[117896] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[118106] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=2448 bytes=258546 drop=0 file=2 stop=none
+[118306] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[118506] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=11869 bytes=1273630 age=2 drop=0/0 file=6
+[118716] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[118916] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[119126] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=2542 bytes=268544 drop=0 file=2 stop=none
+[119326] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[119526] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=11948 bytes=1282013 age=193 drop=0/0 file=6
+[119736] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[119936] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[120146] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=2632 bytes=277996 drop=0 file=2 stop=none
+[120346] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[120556] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=12048 bytes=1292593 age=168 drop=0/0 file=6
+[120756] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[120956] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[121166] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=2725 bytes=287893 drop=0 file=2 stop=none
+[121366] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[121576] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=12148 bytes=1303165 age=150 drop=0/0 file=6
+[121776] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[121976] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[122186] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.6 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=2841 bytes=300022 drop=0 file=2 stop=none
+[122386] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[122596] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=12248 bytes=1313748 age=127 drop=0/0 file=6
+[122796] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[122996] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=2932 bytes=309729 drop=0 file=2 stop=none
+[123206] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[123406] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=12348 bytes=1324328 age=110 drop=0/0 file=6
+[123616] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[123816] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[124026] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=3046 bytes=321669 drop=0 file=2 stop=none
+[124226] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[124426] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=12448 bytes=1334910 age=85 drop=0/0 file=6
+[124636] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[124836] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[125046] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=3134 bytes=331090 drop=0 file=2 stop=none
+[125246] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[125446] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=12548 bytes=1345495 age=69 drop=0/0 file=6
+[125656] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[125856] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[126066] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=3228 bytes=340927 drop=0 file=2 stop=none
+[126266] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[126466] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=12648 bytes=1356074 age=45 drop=0/0 file=6
+[126676] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[126876] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[127086] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=3322 bytes=350924 drop=0 file=2 stop=none
+[127286] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[127496] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=12749 bytes=1366588 age=17 drop=0/0 file=6
+[127696] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[127896] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=3430 bytes=362277 drop=0 file=2 stop=none
+[128106] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[128306] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=12849 bytes=1377167 age=2 drop=0/0 file=6
+[128516] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[128716] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[128916] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=3518 bytes=371531 drop=0 file=2 stop=none
+[129126] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[129326] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=12928 bytes=1385542 age=191 drop=0/0 file=6
+[129536] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[129736] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[129936] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=3628 bytes=383235 drop=0 file=2 stop=none
+[130146] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[130346] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=13028 bytes=1396124 age=167 drop=0/0 file=6
+[130556] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[130756] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[130966] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=3724 bytes=393429 drop=0 file=2 stop=none
+[131166] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[131366] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=13128 bytes=1406700 age=152 drop=0/0 file=6
+[131576] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[131776] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[131986] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=3808 bytes=402293 drop=0 file=2 stop=none
+[132186] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[132386] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=13228 bytes=1417276 age=128 drop=0/0 file=6
+[132596] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[132796] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=3920 bytes=414035 drop=0 file=2 stop=none
+[133006] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[133206] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=13328 bytes=1427856 age=110 drop=0/0 file=6
+[133406] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[133616] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[133816] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=4013 bytes=423938 drop=0 file=2 stop=none
+[134026] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[134226] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=13428 bytes=1438442 age=84 drop=0/0 file=6
+[134426] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[134636] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[134836] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=4102 bytes=433296 drop=0 file=2 stop=none
+[135046] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[135246] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=13528 bytes=1449025 age=68 drop=0/0 file=6
+[135456] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[135656] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[135856] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=4220 bytes=445785 drop=0 file=2 stop=none
+[136066] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[136266] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=13628 bytes=1459602 age=44 drop=0/0 file=6
+[136476] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[136676] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[136876] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=4321 bytes=456461 drop=0 file=2 stop=none
+[137086] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[137286] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=13729 bytes=1470286 age=17 drop=0/0 file=6
+[137496] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[137696] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[137896] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=4408 bytes=465623 drop=0 file=2 stop=none
+[138106] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=13828 bytes=1480606 age=4 drop=0/0 file=6
+[138306] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[138516] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[138716] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=4521 bytes=477618 drop=0 file=2 stop=none
+[138916] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[139126] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=13908 bytes=1489084 age=190 drop=0/0 file=6
+[139326] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[139536] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[139736] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=4585 bytes=484390 drop=0 file=2 stop=none
+[139936] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[140146] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=14008 bytes=1499668 age=167 drop=0/0 file=6
+[140346] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[140556] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[140756] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=4701 bytes=496520 drop=0 file=2 stop=none
+[140956] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[141166] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=14108 bytes=1510242 age=149 drop=0/0 file=6
+[141366] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[141576] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[141776] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=4797 bytes=506712 drop=0 file=2 stop=none
+[141976] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[142186] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=14208 bytes=1520822 age=125 drop=0/0 file=6
+[142386] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[142596] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[142796] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=4887 bytes=516322 drop=0 file=2 stop=none
+[142996] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=14308 bytes=1531404 age=110 drop=0/0 file=6
+[143206] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[143406] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[143616] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=4985 bytes=526548 drop=0 file=2 stop=none
+[143816] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[144026] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=14408 bytes=1541986 age=86 drop=0/0 file=6
+[144226] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[144426] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[144636] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=5093 bytes=538069 drop=0 file=2 stop=none
+[144836] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[145046] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=14508 bytes=1552571 age=68 drop=0/0 file=6
+[145246] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[145446] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[145656] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=5181 bytes=547326 drop=0 file=2 stop=none
+[145856] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[146066] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=14608 bytes=1563150 age=42 drop=0/0 file=6
+[146266] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[146466] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[146676] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=5292 bytes=558972 drop=0 file=2 stop=none
+[146876] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[147086] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=14709 bytes=1573826 age=14 drop=0/0 file=6
+[147286] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[147486] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[147696] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=5386 bytes=568967 drop=0 file=2 stop=none
+[147896] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=14808 bytes=1584142 age=1 drop=0/0 file=6
+[148106] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[148306] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[148516] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.7 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=5472 bytes=578021 drop=0 file=2 stop=none
+[148716] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[148916] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=14889 bytes=1592715 age=187 drop=0/0 file=6
+[149126] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[149326] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[149536] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=5585 bytes=590026 drop=0 file=2 stop=none
+[149736] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[149936] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=14988 bytes=1603202 age=165 drop=0/0 file=6
+[150146] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[150346] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[150556] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.6 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=5677 bytes=599667 drop=0 file=2 stop=none
+[150756] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[150956] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.4 pwm=1500,1682,1615,1627
+[SD] RECORDING n=15088 bytes=1613781 age=150 drop=0/0 file=6
+[151166] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[151366] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[151576] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=5788 bytes=611480 drop=0 file=2 stop=none
+[151776] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[151986] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=15188 bytes=1624365 age=124 drop=0/0 file=6
+[152186] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[152386] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[152596] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=5877 bytes=620829 drop=0 file=2 stop=none
+[152796] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=15288 bytes=1634940 age=107 drop=0/0 file=6
+[153006] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[153206] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[153406] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=5988 bytes=632635 drop=0 file=2 stop=none
+[153616] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[153816] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=15388 bytes=1645518 age=84 drop=0/0 file=6
+[154026] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[154226] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[154436] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=6053 bytes=639495 drop=0 file=2 stop=none
+[154636] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[154836] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=15488 bytes=1656095 age=66 drop=0/0 file=6
+[155046] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[155246] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[155456] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=6169 bytes=651626 drop=0 file=2 stop=none
+[155656] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[155856] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=15588 bytes=1666670 age=43 drop=0/0 file=6
+[156066] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[156266] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[156476] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=6261 bytes=661425 drop=0 file=2 stop=none
+[156676] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[156876] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=15689 bytes=1677352 age=17 drop=0/0 file=6
+[157086] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[157286] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[157496] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=6378 bytes=673819 drop=0 file=2 stop=none
+[157696] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=15789 bytes=1687769 age=0 drop=0/0 file=6
+[157906] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[158106] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.3 pwm=1500,1682,1615,1627
+[158306] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=6444 bytes=680779 drop=0 file=2 stop=none
+[158516] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[158716] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=15869 bytes=1696245 age=187 drop=0/0 file=6
+[158926] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[159126] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[159326] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=6564 bytes=693453 drop=0 file=2 stop=none
+[159536] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[159736] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=15968 bytes=1706726 age=164 drop=0/0 file=6
+[159946] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[160146] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[160346] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=6653 bytes=702808 drop=0 file=2 stop=none
+[160556] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[160756] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=16068 bytes=1717304 age=148 drop=0/0 file=6
+[160966] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[161166] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[161376] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=6769 bytes=715100 drop=0 file=2 stop=none
+[161576] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[161776] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=16168 bytes=1727888 age=124 drop=0/0 file=6
+[161986] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[162186] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.0 pwm=1500,1682,1615,1627
+[162396] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=6857 bytes=724358 drop=0 file=2 stop=none
+[162596] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=4.5 pwm=1500,1682,1615,1627
+[162796] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=6.9 pwm=1500,1682,1615,1627
+[SD] RECORDING n=16269 bytes=1738561 age=115 drop=0/0 file=6
+[162955] [STATE] LAUNCH (accel)
+[162955] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=52.7 pwm=1806,1900,1790,1891
+[163026] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=0 q=118.5 pwm=1784,1873,1816,1920
+[163112] [WARN] loop max 9070us, deadline skips=0
+[163146] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=186.4 pwm=1761,1849,1827,1933
+[163356] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=251.2 pwm=1608,1596,1727,1933
+[QSPI] RECORDING n=6949 bytes=734194 drop=0 file=2 stop=none
+[163556] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=647.8 pwm=1594,1504,1649,1933
+[163756] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=1492.0 pwm=1665,1572,1647,1933
+[163776] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=0 q=1525.3 pwm=1658,1589,1663,1926
+[SD] RECORDING n=16369 bytes=1749526 age=94 drop=0/0 file=6
+[163866] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=1070.2 pwm=1584,1410,1565,1933
+[164066] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=711.8 pwm=1449,1376,1658,1925
+[164155] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=0 q=1139.4 pwm=1445,1422,1715,1932
+[164356] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=1500.8 pwm=1349,1686,1921,1779
+[QSPI] RECORDING n=7060 bytes=746496 drop=0 file=2 stop=none
+[164556] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=604.7 pwm=1415,1559,1884,1933
+[164755] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=0 q=2093.3 pwm=1460,1507,1777,1924
+[SD] RECORDING n=16467 bytes=1760433 age=81 drop=0/0 file=6
+[164766] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=1860.6 pwm=1461,1496,1775,1933
+[164966] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=1707.6 pwm=1547,1496,1688,1933
+[165026] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=0 q=2400.0 pwm=1498,1473,1713,1933
+[165236] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=0 q=4757.3 pwm=1491,1596,1729,1817
+[165316] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=2687.7 pwm=1518,1530,1751,1933
+[QSPI] RECORDING n=7152 bytes=756824 drop=0 file=2 stop=none
+[165516] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=2613.4 pwm=1506,1552,1784,1933
+[165545] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=0 q=2819.3 pwm=1481,1468,1718,1925
+[165596] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=2582.7 pwm=1543,1458,1654,1933
+[SD] RECORDING n=16565 bytes=1771437 age=84 drop=0/0 file=6
+[165766] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=0 q=2195.3 pwm=1324,1413,1683,1787
+[165906] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=2047.8 pwm=1447,1514,1806,1933
+[166106] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=138.6 pwm=1524,1376,1412,1754
+[166316] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=247.3 pwm=1281,1376,1717,1816
+[QSPI] RECORDING n=7236 bytes=766155 drop=0 file=2 stop=none
+[166416] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=29.7 pwm=1500,1682,1615,1627
+[166476] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=112.0 pwm=1194,1659,1691,1420
+[166676] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=717.1 pwm=1588,1633,1309,1458
+[SD] RECORDING n=16664 bytes=1782377 age=71 drop=0/0 file=6
+[166826] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=49.1 pwm=1500,1682,1615,1627
+[166966] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=73.7 pwm=1444,1376,1569,1831
+[167166] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=440.7 pwm=1464,1639,1914,1933
+[QSPI] RECORDING n=7352 bytes=778990 drop=0 file=2 stop=none
+[167376] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=320.0 pwm=1504,1806,1921,1814
+[167576] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=200.7 pwm=1530,1945,1921,1701
+[SD] RECORDING n=16762 bytes=1793251 age=72 drop=0/0 file=6
+[167786] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=153.6 pwm=1552,1988,1827,1585
+[167986] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=138.6 pwm=1466,1915,1576,1321
+[168196] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=105.7 pwm=1524,1923,1526,1321
+[QSPI] RECORDING n=7440 bytes=788662 drop=0 file=2 stop=none
+[168396] [TAILFIN] FLIGHT ctrl=1 hw=1 sat=1 q=85.4 pwm=1528,1906,1504,1321
+[168596] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=45.9 pwm=1500,1682,1615,1627
+[SD] RECORDING n=16861 bytes=1804141 age=67 drop=0/0 file=6
+[168806] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=14.4 pwm=1500,1682,1615,1627
+[169006] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=3.8 pwm=1500,1682,1615,1627
+[169216] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.7 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=7554 bytes=801153 drop=0 file=2 stop=none
+[169416] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.9 pwm=1500,1682,1615,1627
+[169616] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=0.5 pwm=1500,1682,1615,1627
+[SD] RECORDING n=16961 bytes=1815032 age=36 drop=0/0 file=6
+[169826] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=11.9 pwm=1500,1682,1615,1627
+[170026] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=27.8 pwm=1500,1682,1615,1627
+[170236] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=32.4 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=7629 bytes=809382 drop=0 file=2 stop=none
+[170256] [STATE] DEPLOY (vz<-7m/s) - servo active
+[170436] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=24.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=17060 bytes=1825837 age=25 drop=0/0 file=6
+[170646] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=874.7 pwm=1500,1682,1615,1627
+[170846] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=1800.7 pwm=1500,1682,1615,1627
+[171046] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=35.8 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=7749 bytes=822333 drop=0 file=2 stop=none
+[171256] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=1727.6 pwm=1500,1682,1615,1627
+[171456] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=225.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=17160 bytes=1836473 age=0 drop=0/0 file=6
+[171666] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=523.5 pwm=1500,1682,1615,1627
+[171866] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=370.7 pwm=1500,1682,1615,1627
+[172066] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=42.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=7833 bytes=831235 drop=0 file=2 stop=none
+[172276] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=161.4 pwm=1500,1682,1615,1627
+[172476] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=4.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=17240 bytes=1844994 age=189 drop=0/0 file=6
+[172686] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=54.6 pwm=1500,1682,1615,1627
+[172886] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=63.2 pwm=1500,1682,1615,1627
+[173096] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=46.0 pwm=1500,1682,1615,1627
+[173116] [WARN] loop max 9708us, deadline skips=0
+[QSPI] RECORDING n=7924 bytes=840909 drop=0 file=2 stop=none
+[173296] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=18.7 pwm=1500,1682,1615,1627
+[173496] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=26.6 pwm=1500,1682,1615,1627
+[SD] RECORDING n=17340 bytes=1855598 age=167 drop=0/0 file=6
+[173706] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=27.2 pwm=1500,1682,1615,1627
+[173906] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=17.4 pwm=1500,1682,1615,1627
+[174116] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=34.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=8037 bytes=852941 drop=0 file=2 stop=none
+[174316] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=25.3 pwm=1500,1682,1615,1627
+[174516] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=15.9 pwm=1500,1682,1615,1627
+[SD] RECORDING n=17441 bytes=1866306 age=148 drop=0/0 file=6
+[174726] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=23.2 pwm=1500,1682,1615,1627
+[174926] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=18.5 pwm=1500,1682,1615,1627
+[175136] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=13.4 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=8125 bytes=862299 drop=0 file=2 stop=none
+[175336] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=19.6 pwm=1500,1682,1615,1627
+[SD] RECORDING n=17540 bytes=1876814 age=124 drop=0/0 file=6
+[175546] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=28.8 pwm=1500,1682,1615,1627
+[175746] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=11.4 pwm=1500,1682,1615,1627
+[175946] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=17.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=8241 bytes=874539 drop=0 file=2 stop=none
+[176156] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=27.3 pwm=1500,1682,1615,1627
+[176356] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=19.7 pwm=1500,1682,1615,1627
+[SD] RECORDING n=17640 bytes=1887419 age=108 drop=0/0 file=6
+[176566] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=15.3 pwm=1500,1682,1615,1627
+[176766] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=17.9 pwm=1500,1682,1615,1627
+[176966] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=24.3 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=8329 bytes=883897 drop=0 file=2 stop=none
+[177176] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=29.7 pwm=1500,1682,1615,1627
+[177376] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=16.9 pwm=1500,1682,1615,1627
+[SD] RECORDING n=17741 bytes=1898121 age=86 drop=0/0 file=6
+[177586] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=9.7 pwm=1500,1682,1615,1627
+[177786] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=11.1 pwm=1500,1682,1615,1627
+[177986] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=9.4 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=8420 bytes=893545 drop=0 file=2 stop=none
+[178196] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=33.1 pwm=1500,1682,1615,1627
+[178396] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=22.9 pwm=1500,1682,1615,1627
+[SD] RECORDING n=17841 bytes=1908723 age=61 drop=0/0 file=6
+[178606] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=12.6 pwm=1500,1682,1615,1627
+[178806] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=7.0 pwm=1500,1682,1615,1627
+[179006] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=27.3 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=8510 bytes=903101 drop=0 file=2 stop=none
+[179216] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=22.7 pwm=1500,1682,1615,1627
+[179416] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=12.0 pwm=1500,1682,1615,1627
+[SD] RECORDING n=17941 bytes=1919268 age=35 drop=0/0 file=6
+[179626] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=14.8 pwm=1500,1682,1615,1627
+[179826] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=5.5 pwm=1500,1682,1615,1627
+[180036] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=12.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=8620 bytes=914692 drop=0 file=2 stop=none
+[180236] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=35.7 pwm=1500,1682,1615,1627
+[180436] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=16.5 pwm=1500,1682,1615,1627
+[SD] RECORDING n=18041 bytes=1929871 age=33 drop=0/0 file=6
+[180646] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=5.8 pwm=1500,1682,1615,1627
+[180846] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=15.2 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=8736 bytes=927017 drop=0 file=2 stop=none
+[181056] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=36.7 pwm=1500,1682,1615,1627
+[181256] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=2.3 pwm=1500,1682,1615,1627
+[SD] RECORDING n=18141 bytes=1940485 age=8 drop=0/0 file=6
+[181456] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=11.6 pwm=1500,1682,1615,1627
+[181666] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=24.5 pwm=1500,1682,1615,1627
+[181866] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=11.9 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=8801 bytes=933900 drop=0 file=2 stop=none
+[182076] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=22.5 pwm=1500,1682,1615,1627
+[182276] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=8.5 pwm=1500,1682,1615,1627
+[SD] RECORDING n=18221 bytes=1948989 age=189 drop=0/0 file=6
+[182486] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=15.2 pwm=1500,1682,1615,1627
+[182686] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=8.9 pwm=1500,1682,1615,1627
+[182886] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=11.7 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=8913 bytes=945757 drop=0 file=2 stop=none
+[183096] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=13.7 pwm=1500,1682,1615,1627
+[183296] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=25.7 pwm=1500,1682,1615,1627
+[SD] RECORDING n=18320 bytes=1959412 age=168 drop=0/0 file=6
+[183506] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=9.1 pwm=1500,1682,1615,1627
+[183706] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=6.0 pwm=1500,1682,1615,1627
+[183906] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=12.7 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=9004 bytes=955410 drop=0 file=2 stop=none
+[184116] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=23.4 pwm=1500,1682,1615,1627
+[184316] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=23.9 pwm=1500,1682,1615,1627
+[SD] RECORDING n=18420 bytes=1970027 age=150 drop=0/0 file=6
+[184526] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=16.1 pwm=1500,1682,1615,1627
+[184726] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=13.2 pwm=1500,1682,1615,1627
+[184936] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=12.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=9116 bytes=967283 drop=0 file=2 stop=none
+[185136] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=14.5 pwm=1500,1682,1615,1627
+[185336] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=10.5 pwm=1500,1682,1615,1627
+[SD] RECORDING n=18521 bytes=1980753 age=126 drop=0/0 file=6
+[185546] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=17.7 pwm=1500,1682,1615,1627
+[185746] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=8.3 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=9204 bytes=976653 drop=0 file=2 stop=none
+[185956] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=8.4 pwm=1500,1682,1615,1627
+[186156] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=15.7 pwm=1500,1682,1615,1627
+[SD] RECORDING n=18620 bytes=1991257 age=108 drop=0/0 file=6
+[186356] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=22.2 pwm=1500,1682,1615,1627
+[186566] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=11.6 pwm=1500,1682,1615,1627
+[186766] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=4.6 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=9316 bytes=988503 drop=0 file=2 stop=none
+[186976] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=15.5 pwm=1500,1682,1615,1627
+[187176] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=19.5 pwm=1500,1682,1615,1627
+[SD] RECORDING n=18721 bytes=2001960 age=85 drop=0/0 file=6
+[187386] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=6.1 pwm=1500,1682,1615,1627
+[187586] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=11.1 pwm=1500,1682,1615,1627
+[187786] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=11.1 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=9410 bytes=998432 drop=0 file=2 stop=none
+[187996] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=5.5 pwm=1500,1682,1615,1627
+[188196] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=10.5 pwm=1500,1682,1615,1627
+[SD] RECORDING n=18821 bytes=2012552 age=60 drop=0/0 file=6
+[188406] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=14.2 pwm=1500,1682,1615,1627
+[188606] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=15.0 pwm=1500,1682,1615,1627
+[188806] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=6.8 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=9494 bytes=1007310 drop=0 file=2 stop=none
+[189016] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=8.3 pwm=1500,1682,1615,1627
+[189216] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=10.4 pwm=1500,1682,1615,1627
+[SD] RECORDING n=18921 bytes=2023062 age=38 drop=0/0 file=6
+[189426] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=11.6 pwm=1500,1682,1615,1627
+[189626] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=17.1 pwm=1500,1682,1615,1627
+[189836] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=24.2 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=9589 bytes=1017335 drop=0 file=2 stop=none
+[190036] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=14.0 pwm=1500,1682,1615,1627
+[190236] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=9.8 pwm=1500,1682,1615,1627
+[SD] RECORDING n=19020 bytes=2033575 age=34 drop=0/0 file=6
+[190446] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=3.9 pwm=1500,1682,1615,1627
+[190646] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=13.6 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=9693 bytes=1028419 drop=0 file=2 stop=none
+[190856] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=10.8 pwm=1500,1682,1615,1627
+[191056] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=6.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=19120 bytes=2044176 age=9 drop=0/0 file=6
+[191256] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=4.1 pwm=1500,1682,1615,1627
+[191466] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=14.5 pwm=1500,1682,1615,1627
+[191666] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=8.3 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=9813 bytes=1041035 drop=0 file=2 stop=none
+[191876] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=10.0 pwm=1500,1682,1615,1627
+[192076] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=11.7 pwm=1500,1682,1615,1627
+[SD] RECORDING n=19201 bytes=2052761 age=188 drop=0/0 file=6
+[192276] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=13.2 pwm=1500,1682,1615,1627
+[192486] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=17.8 pwm=1500,1682,1615,1627
+[192686] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=14.9 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=9901 bytes=1050384 drop=0 file=2 stop=none
+[192896] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=15.2 pwm=1500,1682,1615,1627
+[193096] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=8.5 pwm=1500,1682,1615,1627
+[SD] RECORDING n=19300 bytes=2063189 age=166 drop=0/0 file=6
+[193306] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=13.7 pwm=1500,1682,1615,1627
+[193506] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=12.2 pwm=1500,1682,1615,1627
+[193706] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=28.6 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=9989 bytes=1059670 drop=0 file=2 stop=none
+[193916] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=7.7 pwm=1500,1682,1615,1627
+[194116] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=7.7 pwm=1500,1682,1615,1627
+[SD] RECORDING n=19400 bytes=2073806 age=150 drop=0/0 file=6
+[194326] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=2.8 pwm=1500,1682,1615,1627
+[194526] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=10.5 pwm=1500,1682,1615,1627
+[194726] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=13.5 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=10081 bytes=1069512 drop=0 file=2 stop=none
+[194936] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=8.7 pwm=1500,1682,1615,1627
+[195136] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=11.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=19501 bytes=2084505 age=128 drop=0/0 file=6
+[195346] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=17.4 pwm=1500,1682,1615,1627
+[195546] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=5.5 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=10189 bytes=1080882 drop=0 file=2 stop=none
+[195756] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=20.9 pwm=1500,1682,1615,1627
+[195956] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=6.4 pwm=1500,1682,1615,1627
+[SD] RECORDING n=19601 bytes=2095115 age=109 drop=0/0 file=6
+[196156] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=6.7 pwm=1500,1682,1615,1627
+[196366] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=5.9 pwm=1500,1682,1615,1627
+[196566] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=9.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=10280 bytes=1090542 drop=0 file=2 stop=none
+[196776] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=8.5 pwm=1500,1682,1615,1627
+[196976] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=8.9 pwm=1500,1682,1615,1627
+[SD] RECORDING n=19701 bytes=2105711 age=84 drop=0/0 file=6
+[197186] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=7.9 pwm=1500,1682,1615,1627
+[197386] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=9.9 pwm=1500,1682,1615,1627
+[197586] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=17.9 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=10397 bytes=1102861 drop=0 file=2 stop=none
+[197796] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=20.6 pwm=1500,1682,1615,1627
+[197996] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=16.4 pwm=1500,1682,1615,1627
+[SD] RECORDING n=19801 bytes=2116311 age=62 drop=0/0 file=6
+[198206] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=6.0 pwm=1500,1682,1615,1627
+[198406] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=9.2 pwm=1500,1682,1615,1627
+[198606] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=12.6 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=10490 bytes=1112790 drop=0 file=2 stop=none
+[198816] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=7.6 pwm=1500,1682,1615,1627
+[199016] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=22.3 pwm=1500,1682,1615,1627
+[SD] RECORDING n=19900 bytes=2126747 age=38 drop=0/0 file=6
+[199226] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=16.5 pwm=1500,1682,1615,1627
+[199426] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=7.7 pwm=1500,1682,1615,1627
+[199636] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=4.6 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=10574 bytes=1121688 drop=0 file=2 stop=none
+[199836] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=10.0 pwm=1500,1682,1615,1627
+[200036] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=9.3 pwm=1500,1682,1615,1627
+[SD] RECORDING n=20001 bytes=2137452 age=33 drop=0/0 file=6
+[200246] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=2.5 pwm=1500,1682,1615,1627
+[200446] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=6.0 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=10684 bytes=1133341 drop=0 file=2 stop=none
+[200656] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=10.8 pwm=1500,1682,1615,1627
+[200856] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=15.8 pwm=1500,1682,1615,1627
+[SD] RECORDING n=20100 bytes=2147946 age=11 drop=0/0 file=6
+[201056] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=30.8 pwm=1500,1682,1615,1627
+[201266] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=8.5 pwm=1500,1682,1615,1627
+[201466] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=10.4 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=10776 bytes=1143080 drop=0 file=2 stop=none
+[201676] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=6.7 pwm=1500,1682,1615,1627
+[201876] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=9.3 pwm=1500,1682,1615,1627
+[SD] RECORDING n=20181 bytes=2156548 age=187 drop=0/0 file=6
+[202076] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=21.3 pwm=1500,1682,1615,1627
+[202286] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=26.1 pwm=1500,1682,1615,1627
+[202486] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=8.2 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=10865 bytes=1152455 drop=0 file=2 stop=none
+[202696] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=16.3 pwm=1500,1682,1615,1627
+[202896] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=21.5 pwm=1500,1682,1615,1627
+[SD] RECORDING n=20280 bytes=2166975 age=165 drop=0/0 file=6
+[203106] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=21.3 pwm=1500,1682,1615,1627
+[203306] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=26.1 pwm=1500,1682,1615,1627
+[203506] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=14.7 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=10976 bytes=1164221 drop=0 file=2 stop=none
+[203716] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=13.8 pwm=1500,1682,1615,1627
+[203916] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=13.2 pwm=1500,1682,1615,1627
+[SD] RECORDING n=20380 bytes=2177590 age=150 drop=0/0 file=6
+[204126] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=26.3 pwm=1500,1682,1615,1627
+[204326] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=26.8 pwm=1500,1682,1615,1627
+[204526] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=16.3 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=11089 bytes=1176181 drop=0 file=2 stop=none
+[204736] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=18.8 pwm=1500,1682,1615,1627
+[204936] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=16.1 pwm=1500,1682,1615,1627
+[SD] RECORDING n=20481 bytes=2188300 age=126 drop=0/0 file=6
+[205146] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=19.3 pwm=1500,1682,1615,1627
+[205346] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=20.2 pwm=1500,1682,1615,1627
+[QSPI] RECORDING n=11153 bytes=1182964 drop=0 file=2 stop=none
+[205556] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=20.5 pwm=1500,1682,1615,1627
+[205756] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=9.9 pwm=1500,1682,1615,1627
+[SD] RECORDING n=20580 bytes=2198811 age=108 drop=0/0 file=6
+[205956] [TAILFIN] FLIGHT ctrl=0 hw=1 sat=0 q=67.7 pwm=1500,1682,1615,1627

@@ -3,6 +3,9 @@
 .vscode/
 *.elf
 *.bin
+# Original recordings only. Firmware images and generated builds stay local.
+!ground-station/logs/2026 연말발사/sd/flight_006.bin
+!ground-station/logs/2026 연말발사/qspi/qspi_002_readback_20261127.bin
 *.hex
 *.map
 
@@ -41,4 +44,3 @@ ENV/
 
 # PlatformIO libraries are kept in lib/ folder and committed to git
 # This ensures version control and offline builds
-

@@ -85,7 +85,17 @@ Playback starts immediately. Use the pause/play button, select a speed from
 1× to 50×, or drag the slider to inspect a particular point in the flight.
 Seeking rebuilds the plotted history and flight statistics up to that point.
 
-The reader accepts ground station CSV recordings, flight-computer SD CSV files
+For the [November 27 flight](logs/2026%20연말발사/README.md), open
+`sd/flight_006.bin` for the full SD session or `qspi/qspi_002_readback_20261127.bin`
+for the independently recorded flash session. Both files include events.
+The ground station can read PSILOG v1 and v2 directly.
+
+To export a BIN, work on a copy in a separate folder and run
+`python binlog_20261122.py path/to/recording.bin` from `ground-station/`.
+The converter creates sibling CSV and TXT files and refuses to overwrite
+existing exports. Preserve the BIN if it reports damaged bytes.
+
+The reader also accepts ground station CSV recordings, flight-computer SD CSV files
 such as `flight_000.csv`, and older TXT logs containing telemetry rows. The
 current event-only TXT files do not contain frames for replay; open the paired
 CSV instead.

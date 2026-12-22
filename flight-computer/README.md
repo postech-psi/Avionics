@@ -2,12 +2,25 @@
 
 Arduino Portenta H7용 로켓 비행 펌웨어다. M7은 센서 수집, 상태 추정,
 발사·전개·착지 판단과 서보 제어를 담당한다. M4는 M7에서 받은 데이터를
-SD카드에 기록하고 XBee로 지상국에 보낸다.
+SD카드와 내장 QSPI 플래시에 기록하고 XBee로 지상국에 보낸다.
+
+## 2026년 11월 27일 연말발사
+
+11월 26일 Team5 소스에서 꼬리핀 기본 모드만 FLIGHT로 바꿔 복원했다.
+[발사 기록과 복원 근거](../ground-station/logs/2026%20연말발사/README.md)에
+원본 파일과 확인 범위를 정리했다. 실기에서 읽어 낸 펌웨어 해시는 없다.
+
+| 코드 | 역할 |
+|---|---|
+| [꼬리핀 설정](src/m7/tailfin_config_20261126.h) | 기본 모드와 기체별 보정값 |
+| [입력 선택](src/m7/tailfin_mode_20261126.h) · [제어기](src/m7/tailfin_controller_20261126.h) | 모드별 입력과 제어 계산 |
+| [추정기 비교](src/m7/estimates/) | UKF2, 이차식과 GRU의 비교 결과를 이벤트에 기록 |
+| [QSPI 기록](src/m4/qspi_log.cpp) · [USB 서비스](src/qspi_service/main.cpp) | 기체 내장 플래시 기록과 별도 읽기 도구 |
 
 | 코어 | 소스 | 실행 주기 |
 |---|---|---|
 | M7 | `src/m7/main_m7.cpp` | 비행 루프 100Hz, UKF는 새 기압 샘플마다 약 50Hz |
-| M4 | `src/m4/main_m4.cpp` | 수신 데이터 SD 기록, XBee 송신 25Hz |
+| M4 | `src/m4/main_m4.cpp` | 수신 데이터 SD·QSPI 기록, XBee 송신 25Hz |
 
 기존 단일코어 펌웨어는 [`legacy/`](legacy/README.md)에 있다.
 현재 프로젝트를 빌드할 때는 포함되지 않는다.
@@ -40,32 +53,20 @@ IMU와 GNSS의 출력 설정은 센서에 미리 저장되어 있어야 한다. 
 pio run
 ```
 
-결과물은 `.pio/build/portenta_h7_m7/firmware.bin`과
-`.pio/build/portenta_h7_m4/firmware.bin`이다. 라이브러리는 `lib/`에 포함되어
-있다. BMP3XX 드라이버에는 `setupNormalMode()`와 `readNonBlocking()`이
+기본 빌드는 `portenta_h7_m4_qspi`와 `portenta_h7_m7_estimates` 두 환경이다.
+결과물은 `.pio/build/<환경 이름>/firmware.bin`에 생긴다. SdFat 2.3.1은
+PlatformIO가 설치하고 센서 라이브러리는 `lib/`에서 읽는다. BMP3XX 드라이버에는 `setupNormalMode()`와 `readNonBlocking()`이
 추가되어 있으므로 원본 라이브러리로 교체하면 현재 코드를 빌드할 수 없다.
 
-## 2. 업로드
+## 2. 빌드 구성 확인
 
-**M4를 먼저 올리고 M7을 나중에 올린다.** M7의 `RPC.begin()`이 M4를 부팅한다.
+기본 M4 빌드는 SD와 QSPI 기록을 포함하고 기본 M7 빌드는 비교 추정치를
+기록한다. `portenta_h7_m4`와 `portenta_h7_m7`는 확장 기능을 제외한
+별도 환경이다. `portenta_h7_qspi_service`는 데이터 회수 전용이다.
 
-```bash
-pio run -e portenta_h7_m4 -t upload
-pio run -e portenta_h7_m7 -t upload
-```
-
-자동 업로드가 포트 오류로 실패하면 RESET 버튼을 두 번 눌러 DFU 모드로
-진입한 뒤 `dfu-util`로 업로드할 수 있다. 아래 주소는 현재 보드 설정의
-플래시 시작 주소다.
-
-```bash
-dfu-util -l
-dfu-util -d 0x2341:0x035b -a 0 -s 0x08100000 -D .pio/build/portenta_h7_m4/firmware.bin
-dfu-util -d 0x2341:0x035b -a 0 -s 0x08040000:leave -D .pio/build/portenta_h7_m7/firmware.bin
-```
-
-부팅 중 서보가 움직인다. 장착된 분리 장치가 작동할 수 있으므로 전원을
-넣기 전에 시험 구성을 확인한다.
+원본 ZIP에 들어 있는 M7 빌드 캐시는 BENCH다. 이 저장소에는 빌드 캐시를
+넣지 않는다. 부팅 중에도 서보가 움직일 수 있다. 기록을 검토할 때는
+보드에 연결할 필요 없이 지상국의 **OPEN LOG**를 사용한다.
 
 ## 3. 부팅과 캘리브레이션
 
@@ -124,12 +125,13 @@ float 필드 순서는 `time`, `lat`, `lon`, `euler[3]`, `accel[3]`, `gyro[3]`,
 `0x80`은 발사 여부나 5초 전개 잠금을 나타내는 비트가 아니다.
 GNSS 응답 비트도 위치 fix를 보장하지 않는다.
 
-## 5. SD 기록
+## 5. SD와 QSPI 기록
 
-M4는 부팅마다 사용하지 않은 번호를 찾아 `flight_NNN.csv`와
-`flight_NNN.txt`를 만든다. CSV에는 수신한 텔레메트리를, TXT에는 센서 초기화,
-캘리브레이션과 상태 전환 메시지를 기록한다. 000부터 999까지 모두 사용하면
-새 기록을 시작하지 않는다.
+M4가 SD에 쓰는 원본은 `flight_NNN.bin` 하나다. PSILOG v1 형식으로
+센서 샘플과 이벤트를 함께 저장한다. QSPI 기록은 독립된 큐를 사용하며
+PSILOG v2 형식이다. 두 기록은 시작점과 길이가 다를 수 있다.
+[지상국](../ground-station/README.md#replay-a-flight)에서 원본 BIN을 열거나
+변환기로 CSV와 TXT를 만들 수 있다.
 
 CSV의 `time_ms`와 M7 텍스트 로그의 `[ms]`는 같은 미션 시계를 사용한다.
 부팅 로그는 미션 시계가 시작되기 전의 시간을 사용하며,
@@ -150,10 +152,9 @@ CSV의 `time_ms`와 M7 텍스트 로그의 `[ms]`는 같은 미션 시계를 사
 센서가 끊겨도 마지막 측정값은 남아 있을 수 있다. 지상국의 SD 로그 재생은
 측정값 존재 여부 대신 이 note를 읽어 상태를 표시한다.
 
-SD 쓰기는 별도 스레드에서 수행하고 200ms 간격으로 flush와 fsync를 시도한다.
-쓰기 오류가 연속 세 번 발생하면 기록을 중단하고 XBee로 알린다. 버퍼가 차면
-데이터가 유실될 수 있고, 실패한 쓰기를 재시도하는 과정에서 CSV 행이 중복될
-수 있다. LANDED 전환 때 출력되는 비행 요약의 drop 카운터와 시간을 함께 확인한다.
+BIN을 변환할 때 손상된 구간이 발견되면 변환기가 TXT에 `BIN_DAMAGE`를
+남긴다. 이때도 원본 BIN을 보존한다. 파일을 정상적으로 읽었다는 사실만으로
+센서나 통신에서 샘플 누락이 없었다고 판단할 수는 없다.
 
 ## 6. 동작 원리
 

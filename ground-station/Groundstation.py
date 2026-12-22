@@ -4,6 +4,8 @@
 #   모든 렌더는 창이 소유한 단일 타이머(RENDER_INTERVAL_MS)가 몰아서 처리한다.
 # =============================================================================
 import sys, serial, struct, threading, time, datetime, os, json, math, re, csv
+from binlog_20261122 import read_bin_frames
+from sd_status_20261122 import Monitor as SdMonitor, COLORS as SD_COLORS
 import numpy                    as np
 import pyqtgraph                as pg
 import pyqtgraph.opengl         as gl
@@ -13,6 +15,7 @@ from   stl                      import mesh
 from   serial.tools             import list_ports
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+MAPS_ENABLED = True
 
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
 #                               Global logging control
@@ -225,7 +228,7 @@ def make_log_font(pixel_size):
     return font
 
 
-APP_TITLE = "PSI Ground Station"
+APP_TITLE = "RENEWAL 20261122 · PSI Ground Station"
 APP_TITLE_PX = 25
 LOGO_HEIGHT = 40
 LOGO_EXTENSIONS = (".png", ".jpg", ".jpeg", ".bmp", ".webp", ".ico", ".svg")
@@ -284,7 +287,7 @@ def discover_basemaps():
     ! 영상 한 장이 수백 MB라 전부 올려두면 안 된다. 목록만 먼저 만들고
       실제 픽셀은 사용자가 고른 지점만 load_basemap_pixels()로 읽는다.
     """
-    if not os.path.isdir(BASEMAP_DIR):
+    if not MAPS_ENABLED or not os.path.isdir(BASEMAP_DIR):
         return []
 
     sites = []
@@ -1156,7 +1159,7 @@ class RocketPathViewer(QtWidgets.QWidget):
         if not self.basemap_sites:
             self.basemap_combo.setEnabled(False)
             self.basemap_combo.setToolTip(
-                "basemaps/ 가 비어 있습니다. fetch_basemap.py 로 먼저 받으세요."
+                "저장된 지도가 없어 GRID를 표시합니다."
             )
         else:
             self.basemap_combo.setCurrentIndex(1)      # 첫 지점을 기본으로
@@ -1338,7 +1341,7 @@ class RocketPathViewer(QtWidgets.QWidget):
                     for m in self.basemap_sites if self.site_offset(m)[1]]
         if not covering:
             print("[basemap] 경고: 현재 위치를 덮는 위성영상이 없습니다. "
-                  "fetch_basemap.py 로 이 좌표를 받으세요.")
+                  "해당 위치의 지도를 준비하면 basemaps/에 넣으세요.")
             return
 
         _, best = min(covering, key=lambda pair: pair[0])
@@ -1751,6 +1754,8 @@ class HealthPanel(QtWidgets.QWidget):
             ("gnss", "GNSS"),
             ("baro_ref", "BARO REF"),
             ("vz", "VZ PATH"),
+            ("sd", "SD CARD"),
+            ("mode", "TAILFIN MODE"),
         ]:
             row = QtWidgets.QHBoxLayout()
             # FLIGHT STATS와 같은 키 스타일을 써서 두 패널의 글자를 통일한다
@@ -1768,8 +1773,12 @@ class HealthPanel(QtWidgets.QWidget):
 
         self._last_status = {}
         self._last_health = 0
+        self.sd_monitor = SdMonitor()
+        self.replay_mode = False
+        self.control_mode = "NO DATA"
         layout.addStretch()
         self.update_health(0)
+        self.render_sd_status()
 
     def set_status(self, key, text, color):
         # 25Hz로 호출되므로 상태가 실제로 바뀔 때만 스타일 재적용
@@ -1787,10 +1796,32 @@ class HealthPanel(QtWidgets.QWidget):
         """테마 전환용 - 캐시를 비우고 마지막 상태로 다시 칠한다."""
         self._last_status.clear()
         self.update_health(self._last_health)
+        self.render_sd_status()
 
     def reset(self):
         self._last_health = 0
+        self.sd_monitor = SdMonitor()
+        self.control_mode = "NO DATA"
         self.reset_styles()
+
+    def observe_log(self, line):
+        self.sd_monitor.receive(line)
+        if "[MODE] BENCH" in line or "[TAILFIN] TEST " in line:
+            self.control_mode = "Q/VZ TEST"
+        elif "[MODE] FLIGHT" in line or "[TAILFIN] FLIGHT " in line:
+            self.control_mode = "FLIGHT"
+        self.render_sd_status()
+
+    def render_sd_status(self):
+        state = self.sd_monitor.display(replay=self.replay_mode)
+        text = ("REPLAY REC" if state=="RECORDING" else "R:"+state) if self.replay_mode else state
+        self.set_status("sd", text, SD_COLORS[state])
+        prefix = "과거 로그 재생값입니다.\n" if self.replay_mode else ""
+        self.value_labels["sd"].setToolTip(prefix + self.sd_monitor.tooltip())
+        self.set_status("mode", self.control_mode,
+                        "#d97706" if self.control_mode=="Q/VZ TEST" else "#64748b")
+        self.value_labels["mode"].setToolTip(
+            "Q/VZ TEST도 LAUNCH 상태에서만 제어합니다. 발사 판정과 낙하산은 켜져 있습니다.")
 
     @QtCore.pyqtSlot(int)
     def update_health(self, health):
@@ -1855,6 +1886,14 @@ class SerialReader(threading.Thread):
         # packet_size     : 시작바이트를 뺀 91B (종료바이트 0x0A 포함)
         # ! telemetry_frame.h 의 PackedSensorData 90B와 반드시 일치해야 한다
 
+    def set_qspi_recording(self, start):
+        port = self.ser
+        if not self.running or port is None:
+            raise serial.SerialException("XBee port is closed")
+        command = b"\nPSIQ START\n" if start else b"\nPSIQ STOP\n"
+        if port.write(command) != len(command):
+            raise serial.SerialException("Incomplete QSPI command")
+
     def stop(self):
         self.running = False
         if self.ser:
@@ -1891,7 +1930,7 @@ class SerialReader(threading.Thread):
 
     def run(self):
         try:
-            self.ser = serial.Serial(self.port, self.baud, timeout=1)
+            self.ser = serial.Serial(self.port, self.baud, timeout=1, write_timeout=0.2)
             self.signals.connection_changed.emit(
                 True, f"CONNECTED  {self.port} @ {self.baud}"
             )
@@ -2031,11 +2070,15 @@ def _raw_health(frame, note):
 
 
 def read_log_frames(path):
-    """로그 파일에서 텔레메트리 프레임을 뽑는다. 지상국 CSV·기체 raw CSV·옛 .txt 지원.
+    """PSILOG BIN·지상국 CSV·기체 raw CSV·옛 TXT에서 프레임을 읽는다.
 
     옛 형식도 읽는 이유: 이미 쌓인 실기 로그가 CSV 전환 전 것들이라
     그것들을 못 읽으면 리플레이의 의미가 절반으로 준다.
     """
+    with open(path, "rb") as probe:
+        prefix = probe.read(8)
+    if os.path.splitext(os.fspath(path))[1].lower() == ".bin" or prefix.startswith(b"PSILOG"):
+        return read_bin_frames(path)
     frames = []
     with open(path, encoding="utf-8", errors="ignore") as handle:
         first = handle.readline()
@@ -2113,6 +2156,8 @@ class LogReplayer(threading.Thread):
                         time.sleep(delay)
                 self.previous = frame["time"]
 
+                for event in frame.get("_events_before", ()):
+                    self.signals.line_received.emit(event)
                 self.signals.telemetry.emit(frame)
                 self.signals.attitude.emit(
                     frame["roll"], frame["pitch"], frame["yaw"]
@@ -2122,6 +2167,8 @@ class LogReplayer(threading.Thread):
                     frame["lat"], frame["lon"], frame["alt"]
                 )
                 self.signals.health.emit(int(frame["health"]))
+                for event in frame.get("_events_after", ()):
+                    self.signals.line_received.emit(event)
                 self.signals.replay_progress.emit(self.index + 1, len(self.frames))
                 self.index += 1
         finally:
@@ -2150,6 +2197,9 @@ class GroundStationWindow(QtWidgets.QMainWindow):
         self._tlm_display = None
         self._connected = False
         self._connection_text = "DISCONNECTED"
+        self._qspi_status = None
+        self._qspi_last_report = 0.0
+        self._qspi_pending = None
         self._log_filename = None
         self._pending_log = []
 
@@ -2257,6 +2307,12 @@ class GroundStationWindow(QtWidgets.QMainWindow):
         toolbar.addWidget(self.connect_button)
         toolbar.addWidget(self.start_log_button)
         toolbar.addWidget(self.stop_log_button)
+
+        self.qspi_button = QtWidgets.QPushButton("START QSPI")
+        self.qspi_button.setEnabled(False)
+        self.qspi_label = QtWidgets.QLabel("QSPI —")
+        toolbar.addWidget(self.qspi_button)
+        toolbar.addWidget(self.qspi_label)
 
         self.log_status_label = QtWidgets.QLabel()
         self.log_status_label.setAlignment(QtCore.Qt.AlignCenter)
@@ -2413,6 +2469,7 @@ class GroundStationWindow(QtWidgets.QMainWindow):
         self.connect_button.clicked.connect(self.toggle_serial)
         self.start_log_button.clicked.connect(self.start_logging)
         self.stop_log_button.clicked.connect(self.stop_logging)
+        self.qspi_button.clicked.connect(self.toggle_qspi_recording)
         self.reset_button.clicked.connect(self.reset_all)
         self.theme_button.clicked.connect(self.toggle_theme)
         self.plot_panel.open_button.clicked.connect(self.open_replay)
@@ -2432,14 +2489,14 @@ class GroundStationWindow(QtWidgets.QMainWindow):
 
         path, _ = QtWidgets.QFileDialog.getOpenFileName(
             self, "Open flight log", os.path.join(BASE_DIR, "logs"),
-            "Flight logs (*.csv *.txt);;All files (*)"
+            "Flight logs (*.bin *.csv *.txt);;All files (*)"
         )
         if not path:
             return
 
         try:
             frames = read_log_frames(path)
-        except OSError as error:
+        except (OSError, ValueError) as error:
             self.append_log(f"[REPLAY] 읽기 실패: {error}")
             return
         if not frames:
@@ -2452,6 +2509,7 @@ class GroundStationWindow(QtWidgets.QMainWindow):
             f"{frames[-1]['time'] - frames[0]['time']:.1f}s"
         )
         self.replay_frames = frames
+        self.health_panel.replay_mode = True
         self.replay_thread = LogReplayer(
             frames, self.signals, self.plot_panel.speed()
         )
@@ -2504,6 +2562,13 @@ class GroundStationWindow(QtWidgets.QMainWindow):
             self.stats_panel.update_stats(frame)
             self.update_mission(frame)
         last = self.replay_frames[index]
+        # Restore historical SD/mode status on seek without filling the text pane.
+        for frame in self.replay_frames[:index+1]:
+            for event in frame.get("_events_before", ()):
+                self.health_panel.observe_log(event)
+            if frame is not last:
+                for event in frame.get("_events_after", ()):
+                    self.health_panel.observe_log(event)
         self.signals.attitude.emit(last["roll"], last["pitch"], last["yaw"])
         self.signals.state.emit(last["state"])
         self.signals.health.emit(int(last["health"]))
@@ -2674,6 +2739,8 @@ class GroundStationWindow(QtWidgets.QMainWindow):
 
     def update_clock(self):
         self.clock_label.setText(datetime.datetime.now().strftime("KST %H:%M:%S"))
+        self.render_qspi_status()
+        self.health_panel.render_sd_status()
         # 1초 동안 도착한 프레임 수 = 실제 텔레메트리 수신율
         self._tlm_rate = self._tlm_count
         self._tlm_count = 0
@@ -2751,6 +2818,17 @@ class GroundStationWindow(QtWidgets.QMainWindow):
     @QtCore.pyqtSlot(bool, str)
     def update_connection_state(self, connected, text):
         self._connected = connected
+        self._qspi_status = None
+        self._qspi_last_report = 0.0
+        self._qspi_pending = None
+        self.render_qspi_status()
+        self.health_panel.replay_mode = False
+        if connected:
+            self.health_panel.sd_monitor = SdMonitor()
+            self.health_panel.control_mode = "NO DATA"
+        else:
+            self.health_panel.sd_monitor.disconnected = True
+        self.health_panel.render_sd_status()
         self._connection_text = text
         self._style_connection()
         self.connect_button.setText("DISCONNECT" if connected else "CONNECT")
@@ -2772,8 +2850,42 @@ class GroundStationWindow(QtWidgets.QMainWindow):
             "color: #f87171; font-weight: bold; padding: 5px;"
         )
 
+    def toggle_qspi_recording(self):
+        if not self._connected or not self.qspi_button.isEnabled() or not self.serial_thread:
+            return
+        start = self._qspi_status == "IDLE"
+        try:
+            self.serial_thread.set_qspi_recording(start)
+        except serial.SerialException as error:
+            self.append_log(f"[ERROR] QSPI command failed: {error}")
+            return
+        self._qspi_pending = (self._qspi_status, time.monotonic() + 4.0)
+        self.render_qspi_status()
+
+    def render_qspi_status(self):
+        now = time.monotonic()
+        current = self._qspi_status if self._connected and now - self._qspi_last_report < 3.5 else None
+        if self._qspi_pending and now >= self._qspi_pending[1]:
+            self._qspi_pending = None
+            self.append_log("[WARN] No aircraft confirmation for the QSPI command")
+        text = "WAIT ACK" if self._qspi_pending else current or "—"
+        self.qspi_label.setText(f"QSPI {text}")
+        can_stop = current in ("STARTING", "ARMED", "RECORDING", "STALE", "DEGRADED")
+        self.qspi_button.setText("STOP QSPI" if can_stop else "START QSPI")
+        self.qspi_button.setEnabled(not self._qspi_pending and (current == "IDLE" or can_stop))
+
     @QtCore.pyqtSlot(str)
     def append_log(self, line):
+        status = re.fullmatch(r"\[QSPI\] ([A-Z]+) n=(\d+) bytes=(\d+) drop=(\d+) file=(-?\d+)(?: stop=([a-z]+))?", line)
+        if status and self._connected:
+            self._qspi_status = status[1]
+            self._qspi_last_report = time.monotonic()
+            note = f" · Stop: {status[6]}" if status[6] and status[6] != "none" else ""
+            self.qspi_label.setToolTip(f"Session {status[5]} · {status[2]} samples synced · {status[4]} dropped{note}")
+            if self._qspi_pending and self._qspi_status != self._qspi_pending[0]:
+                self._qspi_pending = None
+            self.render_qspi_status()
+        self.health_panel.observe_log(line)
         timestamp = datetime.datetime.now().strftime("%H:%M:%S")
         self._pending_log.append(f"{timestamp} {line}")
 
@@ -2928,7 +3040,9 @@ def ensure_pretendard():
 
 
 # === Main ===
-if __name__ == "__main__":
+def main(use_maps=True):
+    global MAPS_ENABLED
+    MAPS_ENABLED = use_maps
     # ! vsync를 끈다 - 반드시 QApplication 생성 전에.
     #   3D 뷰(GLViewWidget)의 기본 swapInterval=1이 창 전체 합성을 60Hz vsync에
     #   묶어버려서, 위젯 하나 갱신할 때마다 ~17ms씩 대기가 걸린다. 그래프를
@@ -2942,5 +3056,9 @@ if __name__ == "__main__":
     ensure_pretendard()
     window = GroundStationWindow()
     window.showMaximized()
-    sys.exit(app.exec_())
+    return app.exec_()
 #20260806_1648 업데이트
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,4 @@
+# Preserve original recordings and exports across Windows and Unix checkouts.
+*.bin binary
+*.csv -text -diff
+*.txt -text -whitespace

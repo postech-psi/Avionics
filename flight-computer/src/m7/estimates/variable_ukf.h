@@ -1,0 +1,149 @@
+//
+// Academic License - for use in teaching, academic research, and meeting
+// course requirements at degree granting institutions only.  Not for
+// government, commercial, or other organizational use.
+//
+// File: ukf.h
+//
+// Code generated for Simulink model 'ukf'.
+//
+// Model version                  : 1.31
+// Simulink Coder version         : 25.2 (R2025b) 28-Jul-2025
+// C/C++ source code generated on : Sun Nov  9 20:56:38 2025
+//
+// Target selection: ert.tlc
+// Embedded hardware selection: ARM Compatible->ARM Cortex-M
+// Code generation objectives:
+//    1. Execution efficiency
+//    2. RAM efficiency
+// Validation result: Not run
+//
+#ifndef variable_ukf_h_
+#define variable_ukf_h_
+#include <cmath>
+#include "rtwtypes.h"
+#define variable_ukf_M                          (rtM)
+
+extern "C"
+{
+  // static real_T rtGetNaN(void);      // 미사용
+  // static real32_T rtGetNaNF(void);   // 미사용
+}                                      // extern "C"
+
+extern "C"
+{
+  extern real_T variableUkf_rtInf;
+  extern real_T variableUkf_rtMinusInf;
+  extern real_T variableUkf_rtNaN;
+  extern real32_T variableUkf_rtInfF;
+  extern real32_T variableUkf_rtMinusInfF;
+  extern real32_T variableUkf_rtNaNF;
+  // static boolean_T rtIsInf(real_T value);      // 미사용
+  // static boolean_T rtIsInfF(real32_T value);   // 미사용
+  // static boolean_T rtIsNaN(real_T value);      // 미사용
+  // static boolean_T rtIsNaNF(real32_T value);   // 미사용
+}                                      // extern "C"
+
+// Class declaration for model ukf
+class VariableUkf final
+{
+  // public data and function members
+ public:
+  // Block signals and states (default storage) for system '<Root>'
+  struct DW {
+    real_T x_hat[2];                   // '<Root>/Kalman_Filter'
+    real_T P_a[4];                     // '<Root>/Kalman_Filter'
+    real_T sigma_points[10];
+    real_T propagated_points[10];
+    boolean_T is_initialized_not_empty;// '<Root>/Kalman_Filter'
+  };
+
+  // External inputs (root inport signals with default storage)
+  struct ExtU {
+    real_T accel_z_in;                 // '<Root>/accel_z_in'
+    real_T baro_altitude_in;           // '<Root>/baro_altitude_in'
+  };
+
+  // External outputs (root outports fed by signals with default storage)
+  struct ExtY {
+    real_T kf_altitude_out;            // '<Root>/kf_altitude_out'
+    real_T kf_velocity_out;            // '<Root>/kf_velocity_out'
+  };
+
+  // Real-time Model Data Structure
+  struct RT_MODEL {
+    const char_T * volatile errorStatus;
+    const char_T* getErrorStatus() const;
+    void setErrorStatus(const char_T* const volatile aErrorStatus);
+  };
+
+  // Copy Constructor
+  VariableUkf(VariableUkf const&) = delete;
+
+  // Assignment Operator
+  VariableUkf& operator= (VariableUkf const&) & = delete;
+
+  // Move Constructor
+  VariableUkf(VariableUkf &&) = delete;
+
+  // Move Assignment Operator
+  VariableUkf& operator= (VariableUkf &&) = delete;
+
+  // Real-Time Model get method
+  VariableUkf::RT_MODEL * getRTM();
+
+  // External inputs
+  ExtU rtU;
+
+  // External outputs
+  ExtY rtY;
+
+  // Process one accepted barometer observation. dt is elapsed seconds;
+  // dt == 0 anchors altitude without reporting a velocity (startup or gap).
+  void step(real_T dt);
+
+  // Constructor
+  VariableUkf();
+
+  // Destructor
+  ~VariableUkf();
+
+  // private data and function members
+ private:
+  // Block states
+  DW rtDW;
+
+  // private member function(s) for subsystem '<Root>'
+  void binary_expand_op_1(real_T in1[10], int32_T in2, const real_T in3[2],
+    const real_T in4[4], int32_T in5);
+  void binary_expand_op(real_T in1[10], int32_T in2, const real_T in3[2], const
+                        real_T in4[4], int32_T in5);
+
+  // Real-Time Model
+  RT_MODEL rtM;
+};
+
+//-
+//  The generated code includes comments that allow you to trace directly
+//  back to the appropriate location in the model.  The basic format
+//  is <system>/block_name, where system is the system number (uniquely
+//  assigned by Simulink) and block_name is the name of the block.
+//
+//  Use the MATLAB hilite_system command to trace the generated code back
+//  to the model.  For example,
+//
+//  hilite_system('<S3>')    - opens system 3
+//  hilite_system('<S3>/Kp') - opens and selects block Kp which resides in S3
+//
+//  Here is the system hierarchy for this model
+//
+//  '<Root>' : 'ukf'
+//  '<S2>'   : 'ukf/Kalman_Filter'
+
+#endif                                 // variable_ukf_h_
+
+//
+// File trailer for generated code.
+//
+// [EOF]
+//

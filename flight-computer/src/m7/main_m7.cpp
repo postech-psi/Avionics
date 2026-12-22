@@ -1,3 +1,4 @@
+// RENEWAL 20261126: IMU-based PID, D3-D6 azimuth +30deg allocation + SD BIN events.
 //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~//
 //~~~~~~~ main_m7.cpp - Portenta H7 (STM32H747) dual-core avionics : M7 ~~~~~//
 //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~//
@@ -5,12 +6,9 @@
 //   GNSS/IMU/Baro -> UKF -> decision FSM -> parachute servo, then the full
 //   frame to M4 over RPC. XBEE(Serial1) and SD belong to M4 - never touched here.
 //
-// EVERYTHING about this file is documented in README section 6:
-//   6.1 loop structure   6.3 sensor validity   6.4 freshness grades
-//   6.5 UKF at 50Hz      6.6 vote windows      6.7 state transitions
-//   6.9 parameter table  6.11 lines you must not delete
+// Year-end reconstruction: see flight-computer/README.md for the mode and provenance.
 // Comments below are limited to "// !" markers on those must-not-delete lines.
-// Build & upload (M4 FIRST, then M7) : README 1-2.
+// Default builds: flight-computer/README.md, sections 1 and 2.
 //
 // [File map] - the [N] tags match the section banners in this file
 //   [1] Data Structure      [2] Sensor Mapping     [3] Flight State
@@ -33,6 +31,10 @@
 #include "../parsers.h"
 #include "../shared/telemetry_frame.h"
 #include "../shared/ipc_protocol.h"
+#ifdef AVIONICS_ESTIMATE_DIAGNOSTICS
+#include "estimates/estimates.h"
+static EstimateDiagnostics estimateDiagnostics;
+#endif
 
 using namespace mbed;
 using namespace rtos;
@@ -67,6 +69,110 @@ Servo           Parachute;                    // deploy servo on D2
 UART            GNSS(PG_14, PG_9, NC, NC);    // NEO-M9N, UBX-POSLLH, 38400
 UART            IMU(PJ_8, PJ_9, NC, NC);      // EBIMU-9DOFV6, 230400
 
+
+// ================= Tailfin scheduled PID =================
+// Current settings and model/airframe assumptions: project README.md
+// 꼬리핀 제어 연결부: 아래에서 IMU/UKF 값을 계산부에 전달하고 결과를 서보에 쓴다.
+// PID 수식과 gain 표는 tailfin_controller_20261126.h에서 독립적으로 시험한다.
+#include "tailfin_controller_20261126.h"
+#include "tailfin_config_20261126.h"
+#include "tailfin_mode_20261126.h"
+static Servo tailfinServos[4];
+static bool tailfinReady = false;
+static tailfin::Controller tailfinPid(TAILFIN_AZIMUTH_OFFSET_DEG);
+
+// 기존 parseIMU()가 받은 12필드를 전달한다.
+// 자세각/자이로는 여기서 사용하고, 가속도는 앞선 UKF 속도 추정에 이미 반영된다.
+// 적분 위치 pos는 이번 자세 PID에 사용하지 않는다.
+struct TailfinImuData {
+    float euler[3]; // raw EBIMU roll/pitch/yaw, degrees
+    float gyro[3];  // raw EBIMU printed-axis x/y/z, degrees/sec; +Z is TAIL
+    float accel[3]; // global ENU linear acceleration, g (used upstream by UKF)
+    float pos[3];   // global integrated position, m (not used by PID)
+};
+// 계산 결과를 확인하기 위한 묶음. 기존 M4 전송 프레임에는 자동 추가되지 않는다.
+// pwmWritten은 Servo에 값을 썼다는 뜻이며 모터의 실제 회전 피드백은 아니다.
+struct TailfinControlOutput {
+    tailfin::Result pid; // current/error quaternions, selected gains, demand, fin angles
+    float verticalVelocityMps=0; // existing IMU + barometer UKF, upward positive
+    float dynamicPressurePa=0;   // estimate using vertical speed, NOT static pressure
+    int pwmUs[4]={1500,1500,1500,1500};
+    bool pwmWritten=false;
+};
+static TailfinControlOutput tailfinOutput;
+
+// setup()에서 한 번 호출한다. 네 채널 설정을 모두 검사한 뒤 attach한다.
+// 핀 중복, D2(낙하산) 사용, 잘못된 범위가 있으면 전체 초기화를 중단한다.
+static bool tailfinBegin() {
+    if (tailfinReady) return true;
+    for (int i=0; i<4; ++i) {
+        if (TAILFIN_PINS[i]<0 || TAILFIN_PINS[i]==2 ||
+            TAILFIN_NEUTRAL_US[i]<TAILFIN_MIN_US || TAILFIN_NEUTRAL_US[i]>TAILFIN_MAX_US ||
+            (TAILFIN_DIRECTION[i]!=1 && TAILFIN_DIRECTION[i]!=-1) ||
+            !std::isfinite(TAILFIN_DEG_PER_US[i]) || TAILFIN_DEG_PER_US[i]<=0) return false;
+        // Preserve the model's +/-20deg range without introducing PWM clipping.
+        const float travelUs=20.0f/TAILFIN_DEG_PER_US[i];
+        if (TAILFIN_NEUTRAL_US[i]-travelUs<TAILFIN_MIN_US ||
+            TAILFIN_NEUTRAL_US[i]+travelUs>TAILFIN_MAX_US) return false;
+        for (int j=0; j<i; ++j) if (TAILFIN_PINS[i]==TAILFIN_PINS[j]) return false;
+    }
+    for (int i=0; i<4; ++i) {
+        tailfinServos[i].attach(TAILFIN_PINS[i],TAILFIN_MIN_US,TAILFIN_MAX_US);
+        if (!tailfinServos[i].attached()) {
+            for (int j=0; j<=i; ++j)
+                if (tailfinServos[j].attached()) tailfinServos[j].detach();
+            return false;
+        }
+    }
+    tailfinReady=true;
+    for (int i=0; i<4; ++i) tailfinServos[i].writeMicroseconds(TAILFIN_NEUTRAL_US[i]);
+    return true;
+}
+
+// Inputs include all 12 IMU values plus the existing UKF's velocity/altitude.
+// Do not integrate accel a second time: parseKalman already fuses accel Z and baro.
+// Invalid/stale inputs or inactive flight reset I and command neutral, not last PWM.
+// [입력] imu=IMU 전체, verticalVelocityMps=상향 UKF 속도(m/s), altitudeM=UKF 고도(m).
+// Both modes require inLaunch/valid IMU; FLIGHT also checks velocity. dt is seconds.
+// [순서] 속도->동압 / 자세->쿼터니언->좌표 변환 / PID->핀 각도->PWM.
+// 이 함수 안에서 가속도를 다시 적분하지 않고 기존 UKF 결과를 재사용한다.
+TailfinControlOutput tailfincontrol(const TailfinImuData& imu,
+                                   float verticalVelocityMps,float altitudeM,
+                                   bool imuFresh,bool velocityValid,bool inLaunch,
+                                   float dt=tailfin::TS) {
+    TailfinControlOutput out;
+    out.verticalVelocityMps=verticalVelocityMps;
+    // 1) 수직 속도로 동압을 근사한다. 실제 바람/수평 속도는 반영되지 않는다.
+    out.dynamicPressurePa=tailfin::verticalPressureEstimate(altitudeM,verticalVelocityMps);
+    // 2) 센서 자세각(deg)에 EBIMU 부호 규약과 뒤집힌 장착을 반영한다.
+    const tailfin::Quaternion qMounted=tailfin::mountedAttitude(imu.euler[0],imu.euler[1],imu.euler[2]);
+    // 3) ENU/기수 Z축을 모델의 NED/기수 X축으로 맞춘다.
+    const tailfin::Quaternion qSim=tailfin::imuToSimulation(qMounted);
+    // 4) 자이로에 같은 장착 회전을 적용한 뒤 기체 축 순서/rad/s로 바꾼다.
+    float mountedRates[3]; tailfin::mountedGyro(imu.gyro,mountedRates);
+    float rates[3]; tailfin::gyroToSimulation(mountedRates,rates);
+    // Match the existing IMU parser's angular validity range.
+    const bool anglesOK=std::isfinite(imu.euler[0]) && std::isfinite(imu.euler[1]) &&
+        std::isfinite(imu.euler[2]) && std::fabs(imu.euler[0])<=180.5f &&
+        std::fabs(imu.euler[1])<=90.5f && std::fabs(imu.euler[2])<=180.5f;
+    // 5) 목표 자세 오차, gain 보간, PID 토크, 4핀 할당을 수행한다.
+    // 마지막 true는 gain scheduling을 사용한다는 뜻이다. 비활성 시 중립/적분 초기화.
+    const auto control=tailfin::selectInputs(TAILFIN_BENCH_MODE,out.dynamicPressurePa,
+        TAILFIN_BENCH_QBAR_PA,imuFresh && anglesOK,velocityValid,inLaunch,verticalVelocityMps);
+    // Test bypasses ONLY qbar/vz gates. LAUNCH, target, freshness and dt stay intact.
+    out.pid=tailfinPid.step(qSim,rates,control.pressurePa,control.enabled,true,dt);
+    for (int i=0; i<4; ++i) {
+        // 6) 각 핀의 명령 각도를 보정 계수로 PWM 펄스 폭(us)으로 변환한다.
+        out.pwmUs[i]=tailfin::commandToPulse(out.pid.command[i],TAILFIN_NEUTRAL_US[i],
+            TAILFIN_DIRECTION[i],TAILFIN_DEG_PER_US[i],TAILFIN_MIN_US,TAILFIN_MAX_US);
+        // 핀 초기화가 끝난 경우만 하드웨어에 쓴다. 미지정이어도 계산 결과는 반환한다.
+        if (tailfinReady) tailfinServos[i].writeMicroseconds(out.pwmUs[i]);
+    }
+    out.pwmWritten=tailfinReady;
+    return out;
+}
+// ================= End tailfin scheduled PID =================
+
 //### Servo geometry (this airframe): 0 deg releases the chute, 120 deg locks ###
 const int SERVO_OPEN_DEG  = 0;
 const int SERVO_CLOSE_DEG = 120;
@@ -90,7 +196,7 @@ FlightState flightState = FlightState::STARTUP;
 //### Loop & flight thresholds ###
 const uint32_t LOOP_PERIOD_MS       = 10;
 const float   launchThreshold       = 2;
-unsigned long force_deploy_time     = 14000;
+unsigned long force_deploy_time     = 14000;    // original flight value
 const float   fallingspeedThreshold = -7;
 const float   TILT_COS_LIMIT        = 0.70711f;
 const float   launchAltThreshold    = 10.0f;
@@ -365,6 +471,9 @@ void parseIMU(SensorData &d) {
             if (parsers::parseImuLine(imuBuf, vals)) {
                 if (imuSampleSane(vals)) {
                     imuLastMs = millis();
+#ifdef AVIONICS_ESTIMATE_DIAGNOSTICS
+                    estimateDiagnostics.observeImu(imuLastMs, vals[8]);
+#endif
                     d.euler[0] = vals[0];  d.euler[1] = vals[1];  d.euler[2] = vals[2];
                     d.gyro[0]  = vals[3];  d.gyro[1]  = vals[4];  d.gyro[2]  = vals[5];
                     d.accel[0] = vals[6];  d.accel[1] = vals[7];  d.accel[2] = vals[8];
@@ -466,6 +575,9 @@ bool parseBaro(SensorData &d) {
 
 // ! CALL ONLY ON A FRESH BARO SAMPLE (=50Hz). The generated UKF hardcodes
 //   dt=0.02s and the baro produces 50 new values/s (README 6.5).
+// 꼬리핀에서 사용하는 속도를 만드는 기존 경로: 전역 Z 선형 가속도 + 기압 고도.
+// 새 기압 샘플이 있을 때만 50Hz로 실행되며, 결과 속도는 d.kalman[1]에 저장된다.
+// IMU 가속도의 g 단위를 m/s²로 바꾸고, 필터 입력 정의에 맞춰 중력항을 더한다.
 void parseKalman(SensorData &d) {
     float aLin = imuFreshNow(millis()) ? d.accel[2] : 0.0f;   // ! stale -> 0, never frozen
     Kalmanfilter.rtU.accel_z_in       = aLin * 9.81f + 9.81f; // ! +g = specific force
@@ -662,7 +774,10 @@ void runDecision(SensorData& s) {
             //### Deploy 3: force timer. deployArmed is redundant at 14s > 5s;
             //    it guards a future force_deploy_time set below the lockout ###
             if (deployArmed && s.time - Launch_Time > force_deploy_time) {
-                enterDeploy("[STATE] DEPLOY (force 14s) - servo active");
+                char why[64];
+                snprintf(why, sizeof(why), "[STATE] DEPLOY (force %lus) - servo active",
+                         force_deploy_time / 1000UL);
+                enterDeploy(why);
             }
             break;
         }
@@ -983,7 +1098,16 @@ void setup() {
     Wire2.begin();
     delay(BARO_BOOT_SETTLE_MS); // give M4 time to boot and BMP390/I2C time to settle
     logMsg("[INIT] HELLO_GROUND");
+    logMsg("[INIT] RENEWAL 20261126: tailfin +30deg PID, IMU mount fix, fin wiring map + BIN");
 
+    logMsg(TAILFIN_BENCH_MODE
+        ? "[MODE] BENCH: tailfin q=275Pa/vz bypass; LAUNCH required; FSM/chute ON"
+        : "[MODE] FLIGHT: tailfin ascent/vz/q>=50Pa; FSM/chute ON");
+    char timerConfig[80];
+    snprintf(timerConfig, sizeof(timerConfig), "[MODE] force deploy timer=%lus after LAUNCH",
+             force_deploy_time / 1000UL);
+    logMsg(timerConfig);
+    logMsg("[TAILFIN] IMU mount: +Z tail (180deg about X); euler pitch/yaw negated");
     sensor_check();
 
     Kalmanfilter.initialize();
@@ -1015,12 +1139,24 @@ void setup() {
 
     Setup_Time    = millis();
     Setup_Time_us = micros();
+#ifdef AVIONICS_ESTIMATE_DIAGNOSTICS
+    estimateDiagnostics.start(Setup_Time_us);
+#endif
     // log prefixes switch from boot ms to mission ms exactly here
     char mc[64];
     snprintf(mc, sizeof(mc), "[ZERO] mission clock start (boot +%lums)",
              (unsigned long)Setup_Time);
     logMsg(mc);
     logMsg("[STATE] PRELAUNCH");
+    logMsg(tailfinBegin() ? "[TAILFIN] Four PWM outputs ready"
+                         : "[TAILFIN] PWM disabled: check pins (not D2), neutral, direction and range");
+    char finConfig[112];
+    snprintf(finConfig, sizeof(finConfig),
+             "[TAILFIN] fin3,4,5,6 -> D%d,D%d,D%d,D%d; fin3 at %.1fdeg from IMU +X, CCW",
+             TAILFIN_PINS[0], TAILFIN_PINS[1], TAILFIN_PINS[2], TAILFIN_PINS[3],
+             double(TAILFIN_AZIMUTH_OFFSET_DEG));
+    logMsg(finConfig);
+    logMsg("[TAILFIN] pwm= order is fin3,fin4,fin5,fin6 (physical position, not header)");
 }
 
 //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~//
@@ -1032,10 +1168,41 @@ void loop() {
     parseIMU(d);
     d.time = millis() - Setup_Time;
 
+#ifdef AVIONICS_ESTIMATE_DIAGNOSTICS
+    const bool newBaroForDiagnostics = parseBaro(d);
+    const uint32_t baroReadUs = newBaroForDiagnostics ? micros() : 0;
+    const uint32_t baroReadMs = baroLastMs;
+    if (newBaroForDiagnostics) parseKalman(d);
+#else
     if (parseBaro(d)) parseKalman(d);   // ! UKF at 50Hz, everything else 100Hz
+#endif
 
     updateSensorHealth();
     runDecision(d);
+
+    // IMU -> ENU/NED quaternion -> attitude error -> scheduled PID -> 4 PWM outputs.
+    const TailfinImuData tailfinImu = {
+        {d.euler[0], d.euler[1], d.euler[2]},
+        {d.gyro[0], d.gyro[1], d.gyro[2]},
+        {d.accel[0], d.accel[1], d.accel[2]},
+        {d.pos[0], d.pos[1], d.pos[2]}
+    };
+    // 제어 적분에 사용할 실제 호출 간격을 초 단위로 구한다. 첫 호출은 0.01s.
+    // 기존 UKF의 50Hz 계산 주기와 여기의 100Hz 자세 제어 주기는 별개다.
+    static uint32_t tailfinLastUs=0;
+    const uint32_t tailfinNowUs=micros();
+    const float tailfinDt=tailfinLastUs ? (tailfinNowUs-tailfinLastUs)*1e-6f : tailfin::TS;
+    tailfinLastUs=tailfinNowUs;
+    const uint32_t tailfinNowMs=millis();
+    // 기존 UKF 사용 가능 판정 재사용: 센서 최신성, 기압 주기, 속도 범위 등을 검사한다.
+    const bool tailfinVelocityValid=vzUsableNow(tailfinNowMs,d.kalman[1]);
+    // Both modes require LAUNCH. TEST bypasses velocity/qbar only; FLIGHT
+    // additionally requires usable positive vz and measured qbar>=50Pa.
+    const bool tailfinInLaunch=flightState==FlightState::LAUNCH;
+    // IMU 12필드 + UKF 속도[1]/고도[0] 전달. 결과는 tailfinOutput에서 확인한다.
+    tailfinOutput=tailfincontrol(tailfinImu,d.kalman[1],d.kalman[0],
+        imuFreshNow(tailfinNowMs),tailfinVelocityValid,tailfinInLaunch,tailfinDt);
+
 
     switch (flightState) {
         case FlightState::LAUNCH: d.state = 0xBB; break;
@@ -1046,6 +1213,27 @@ void loop() {
 
     d.health = sensorFlags();
     ipcSendData(d);
+    // 5Hz commanded-output diagnostics; never feedback from the actual servos.
+    // Emit after the flight decision/data; RPC/USB I/O stays in txThread.
+    static uint32_t tailfinLastLogMs = 0;
+    static int tailfinLastStatus = -1;
+    const int tailfinStatus = (tailfinOutput.pid.enabled ? 1 : 0) |
+                             (tailfinOutput.pwmWritten ? 2 : 0) |
+                             (tailfinOutput.pid.saturated ? 4 : 0);
+    if (tailfinStatus != tailfinLastStatus || millis() - tailfinLastLogMs >= 200) {
+        tailfinLastLogMs = millis();
+        tailfinLastStatus = tailfinStatus;
+        char message[112];
+        snprintf(message, sizeof(message),
+                 "[TAILFIN] %s ctrl=%u hw=%u sat=%u q=%.1f pwm=%d,%d,%d,%d",
+                 TAILFIN_BENCH_MODE ? "TEST" : "FLIGHT",
+                 unsigned(tailfinOutput.pid.enabled), unsigned(tailfinOutput.pwmWritten),
+                 unsigned(tailfinOutput.pid.saturated),
+                 double(TAILFIN_BENCH_MODE ? TAILFIN_BENCH_QBAR_PA : tailfinOutput.dynamicPressurePa),
+                 tailfinOutput.pwmUs[0], tailfinOutput.pwmUs[1],
+                 tailfinOutput.pwmUs[2], tailfinOutput.pwmUs[3]);
+        logMsg(message);
+    }
     flushEvents();
     // ! the ONLY exit for deferred warnings - always after runDecision, and
     //   after the data frame so M4's record order stays data-then-text
@@ -1113,6 +1301,37 @@ void loop() {
         evtReported = g_evtDrops;
         logMsg(m);
     }
+
+#ifdef AVIONICS_ESTIMATE_DIAGNOSTICS
+    // Run after the existing decision, actuator updates and primary telemetry.
+    if (micros() - loopT0 < 6000u) {
+        if (newBaroForDiagnostics && baroRefValid)
+            estimateDiagnostics.observeBaro(baroReadUs, baroReadMs, d.altitude, Setup_Time_us);
+        const uint32_t nowMs = millis();
+        estimateDiagnostics.observe(micros(), nowMs,
+            {d.altitude, 0.0f, 0.0f, d.accel[2], d.euler[1], d.gyro[2]},
+            baroRefValid && baroFreshNow(nowMs) && imuFreshNow(nowMs), flightState == FlightState::LAUNCH);
+        static uint32_t lastDiagnostics = 0;
+        if (nowMs - lastDiagnostics >= 200) {
+            lastDiagnostics = nowMs;
+            char line[100];
+            snprintf(line, sizeof(line),
+                "[UKF2] h=%.2f vz=%.2f h0=%.2f vz0=%.2f apogee0=%.2f quad2=%.2f",
+                double(estimateDiagnostics.altitude()), double(estimateDiagnostics.velocity(nowMs)),
+                double(d.kalman[0]), double(d.kalman[1]), double(d.kalman[2]),
+                double(estimateDiagnostics.quadraticAltitude()));
+            logMsg(line, ipc::TYPE_LOG_SD);
+        }
+        if (micros() - loopT0 < 6000u && estimateDiagnostics.advanceGru()) {
+            const auto& prediction = estimateDiagnostics.prediction();
+            char line[100];
+            snprintf(line, sizeof(line), "[GRU] us=%lu h=%.2f ratio=%.4f quad2=%.2f",
+                (unsigned long)(prediction.gridUs - Setup_Time_us), double(prediction.altitude),
+                double(prediction.ratio), double(prediction.quadraticAltitude));
+            logMsg(line, ipc::TYPE_LOG_SD);
+        }
+    }
+#endif
 
     //### Loop timing report: worst work-time + skipped deadlines ###
     static uint32_t loopMaxUs = 0, dlSkips = 0, lastLoopLog = 0, skipsReported = 0;
