@@ -29,7 +29,15 @@ Thumbs.db
 # Ground station large map data (kept on disk, not committed)
 ground-station/basemaps/
 ground-station/tilecache/
-# Note: ground-station/logs/ IS committed (flight-log archive)
+# Publish selected test records. Keep ad-hoc radio captures and exports local.
+!ground-station/logs/20261126_qspi_bench/qspi_000.bin
+!ground-station/logs/20261126_qspi_bench/qspi_001.bin
+!ground-station/logs/20261126_qspi_bench/qspi_002.bin
+/ground-station/logs/log_*.csv
+/ground-station/logs/log_*.txt
+/ground-station/logs/20261126_qspi_bench/qspi_*.csv
+/ground-station/logs/20261126_qspi_bench/qspi_*.txt
+/_local/
 
 # Python
 __pycache__/

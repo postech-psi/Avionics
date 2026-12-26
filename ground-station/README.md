@@ -7,7 +7,12 @@ without a serial connection.
 
 ## Start the app
 
-Run these commands from the repository root:
+Double-click **start.cmd** in the repository root on Windows or run
+`python start.py`. The first launch installs the dependencies. To check a new
+installation without a connected device, run `python start.py --check`.
+
+For manual installation in your own virtual environment, run these commands
+from the repository root:
 
 ```bash
 cd ground-station
@@ -106,10 +111,17 @@ stored values, so their status display is less complete.
 
 ## Prepare offline maps
 
-Download maps while internet access is available. From `ground-station/`:
+The app starts in grid mode on a fresh checkout. No map is required for
+telemetry or replay. The November 2026 station used `site1` (Goheung) and
+`postech` (campus). The older `site2` preset is centered on the wind tunnel.
+
+If authorized to store imagery locally, use the map tool before going offline.
+From `ground-station/`, use `.venv\Scripts\python.exe` on Windows or
+`.venv/bin/python` on Unix in place of `python` when using the launcher:
 
 ```bash
 python fetch_basemap.py site1  # 고흥만 항공센터
+python fetch_basemap.py postech  # POSTECH campus
 python fetch_basemap.py site2  # POSTECH 풍동동
 ```
 

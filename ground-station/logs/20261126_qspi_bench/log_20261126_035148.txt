@@ -1,0 +1,1123 @@
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[3220] [INIT] HELLO_GROUND
+[3220] [INIT] RENEWAL 20261122: tailfin PID + BIN logging
+[3220] [MODE] BENCH: tailfin q=275Pa/vz bypass; LAUNCH required; FSM/chute ON
+[3220] [INIT] Sensor check (baro retry up to 10s, UART 2s)...
+[5246] [INIT] Baro BMP390 OK (I2C 0x76)
+[5246] [INIT] IMU OK (205/206 lines valid, 102 Hz)
+[5246] [INIT] GNSS OK (56 ubx frames, ~28Hz, fix=no)
+[5246] [INIT] Sensor summary: baro=OK imu=OK gnss=OK servo=n/a
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[WARN] IPC frame rejected (checksum) - inter-core byte loss
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[9245] [CAL] IMU gyro zero (5s) - KEEP STILL
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[144586] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[144796] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[144996] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[145196] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[145406] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[145606] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[145816] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[146016] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[146216] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[146426] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[146626] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[146836] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[147036] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[147236] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[147446] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[147646] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[147856] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[148056] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[148256] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[148466] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[148666] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[148866] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[149076] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[149276] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[149486] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[149686] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[149886] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[150096] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[150296] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[150506] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[150706] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[150906] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[151116] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[151316] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[151526] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[151726] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[151926] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[152136] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[152336] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[152546] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[152746] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[152946] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[153156] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[153356] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[153566] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[153766] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[153966] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[154176] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[154376] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[154586] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[154786] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[154986] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[155196] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[155396] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[155606] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[155806] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[156006] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[156216] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[156416] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[156616] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[156826] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[157026] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[157236] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[157436] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[157636] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[157846] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[158046] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[158256] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[158456] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[158656] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[158866] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[159066] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[159276] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[159476] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[159676] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[159886] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[160086] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[160296] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[160496] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[160696] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[160906] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[161106] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[161316] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[161516] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[161716] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[161886] [STATE] LAUNCH (accel)
+[161886] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1794,1410,1194,1578
+[162086] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1765,1194,1232,1803
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[162286] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1800,1195,1200,1806
+[162496] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1667,1194,1330,1803
+[162696] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1323,1194,1677
+[162906] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1235,1194,1766
+[163106] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1805,1225,1194,1773
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[163306] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1248,1194,1752
+[163516] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1241,1194,1760
+[163716] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1243,1194,1757
+[163926] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1247,1194,1753
+[164126] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1240,1194,1760
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[164326] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1243,1194,1758
+[164536] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1242,1194,1758
+[164736] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1242,1194,1758
+[164946] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1242,1194,1758
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[165146] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1242,1194,1758
+[165346] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1246,1194,1754
+[165556] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1244,1194,1756
+[165756] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1245,1194,1755
+[165966] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1244,1194,1756
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[166166] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1244,1194,1755
+[166376] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1242,1194,1758
+[166576] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1244,1194,1756
+[166776] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1246,1194,1754
+[166986] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1245,1194,1755
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[167186] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1246,1194,1754
+[167396] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1246,1194,1754
+[167596] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1245,1194,1755
+[167796] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1245,1194,1755
+[168006] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1245,1194,1755
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[168206] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1245,1194,1755
+[168406] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1244,1194,1756
+[168616] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1246,1194,1754
+[168816] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1246,1194,1754
+[169026] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1248,1194,1752
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[169226] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1247,1194,1753
+[169426] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1247,1194,1753
+[169636] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1247,1194,1753
+[169836] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1247,1194,1753
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[170046] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1248,1194,1751
+[170246] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1247,1194,1753
+[170446] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1247,1194,1753
+[170656] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1246,1194,1753
+[170856] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1247,1194,1753
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[171066] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1247,1194,1753
+[171266] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1247,1194,1753
+[171466] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1247,1194,1753
+[171676] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1247,1194,1753
+[171876] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1246,1194,1753
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[172086] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1247,1194,1752
+[172286] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1247,1194,1753
+[172486] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1801,1236,1194,1758
+[172696] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1248,1197,1755
+[172896] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1727,1196,1276,1806
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[173106] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1789,1198,1215,1806
+[173306] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1791,1195,1210,1806
+[173506] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1788,1197,1215,1806
+[173716] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1786,1197,1217,1806
+[173916] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1774,1196,1228,1806
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[174126] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1799,1196,1204,1806
+[174326] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1266,1197,1738
+[174526] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1399,1202,1609
+[174736] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1384,1196,1619
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[174936] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1698,1194,1281,1785
+[175146] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1239,1194,1761
+[175346] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1238,1194,1762
+[175546] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1238,1194,1761
+[175756] [TAILFIN] TEST ctrl=1 hw=1 sat=1 q=275.0 pwm=1806,1243,1194,1756
+[175896] [STATE] DEPLOY (force 14s) - servo active
+[175896] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[176096] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[176306] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[176506] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[176716] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[176916] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[177116] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[177326] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[177526] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[177736] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[177936] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[178136] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[178346] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[178546] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[178756] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[178956] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[179156] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[179366] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[179566] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[179776] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[179976] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[180176] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[180386] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[180586] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[180796] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[180996] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[181196] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[181406] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[181606] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[181816] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[182016] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[182216] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[182426] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[182626] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[182836] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[183036] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[183236] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[183446] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[183646] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[183856] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[184056] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[184256] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[184466] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[184666] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[184876] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[185076] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[185276] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[185486] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[185686] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[185896] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[186096] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[186296] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[186506] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[186706] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[186916] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[187116] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[187316] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[187526] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[187726] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[187936] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[188136] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[188336] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[188546] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[188746] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[188956] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[189156] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[189356] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[189566] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[189766] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[189976] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[190176] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[190376] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[190586] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[190786] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[190996] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[191196] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[191396] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[191606] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[191806] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[192016] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[192216] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[192416] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[192626] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[192826] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[193036] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[193236] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[193436] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[193515] [STATE] LANDED (static 15s of last 25s)
+[SYS] flight summary: written=0 sd_drops=0 log_drops=0 ipc_bad=1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[193646] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[193846] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[194056] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[194256] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[194456] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[194666] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[194866] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[195076] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[195276] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[195476] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[195686] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[195886] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[196086] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[196296] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[196496] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[196706] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[196906] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[197116] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[197316] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[197516] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[197726] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[197926] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[198136] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[198336] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[198536] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[198746] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[198946] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[199156] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[199356] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[199556] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[199766] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[199966] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[200176] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[200376] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[200576] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[200786] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[200986] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[201196] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[201396] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[201596] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[201806] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[202006] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[202216] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[202416] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[202616] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[202826] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[203026] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[203236] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[203436] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[203636] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[203846] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[204046] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[204256] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[204456] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[204656] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[204866] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[205066] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[205276] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[205476] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[205676] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[205886] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[206086] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[206296] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[206496] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[206696] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[206906] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[207106] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[207316] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[207516] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[207716] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[207926] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[208126] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[208336] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[208536] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[208736] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[208946] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[209146] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[209356] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[209556] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[209756] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[209966] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[210166] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[210376] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[210576] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[210776] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[210986] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[211186] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[211396] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[211596] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[211796] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[212006] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[212206] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[212416] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[212616] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[212816] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[213026] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[213226] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[213436] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[213636] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[213836] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[214046] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[214246] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[214456] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[214656] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[214856] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[215066] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[215266] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[215476] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[215676] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[215876] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[216086] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[216286] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[216496] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[216696] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[216896] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[217106] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[217306] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[217516] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[217716] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[217916] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[218126] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[218326] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[218536] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[218736] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[218936] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[219146] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[219346] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[219556] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[219756] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[219956] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[220166] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[220366] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[220576] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[220776] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[220976] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[221186] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[221386] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[221596] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[221796] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[221996] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[222206] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[222406] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[222616] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[222816] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[223016] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[223226] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[223426] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[223636] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[223836] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[224036] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[224246] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[224446] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[224656] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[224856] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[225056] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[225266] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[225466] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[225676] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[225876] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[226076] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[226286] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[226486] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[226696] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[226896] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[227096] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[227306] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[227506] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[227716] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[227916] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[228116] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[228326] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[228526] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[228736] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[228936] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[229136] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[229346] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[229546] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[229756] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[229956] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[230156] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[230366] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[230566] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[230776] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[230976] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[231176] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[231386] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[231586] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[231796] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[231996] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[232196] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[232406] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[232606] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[232816] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[233016] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[233216] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[233426] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[233626] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[233836] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[234036] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[234236] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[234446] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[234646] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[234856] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[235056] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[235256] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[235466] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[235666] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[235876] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[236076] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[236276] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[236486] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[236686] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[236896] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[237096] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[237296] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[237506] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[237706] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[237916] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[238116] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[238316] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[238526] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[238726] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[238936] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[239136] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[239336] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[239546] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[239746] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[239956] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[240156] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[240356] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[240566] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[240766] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[240976] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[241176] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[241376] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[241586] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[241786] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[241996] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[242196] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[242396] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[242606] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[242806] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[243016] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[243216] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[243416] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[243626] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[243826] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[244036] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[244236] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[244446] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[244646] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[244846] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[245056] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[245256] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[245466] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[245666] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[245866] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[246076] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[246276] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[246486] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[246686] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[246886] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[247096] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[247296] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[247506] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[247706] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[247906] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[248116] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[248316] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[248526] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[248726] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[248926] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[249136] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[249336] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[249546] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[249746] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[249946] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[250156] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[250356] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[250566] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[250766] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[250966] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[251176] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[251376] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[251586] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[251786] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[251986] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[252196] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[252396] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[252606] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[252806] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[253006] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[253216] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[253416] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[253626] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[253826] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[254026] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[254236] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[254436] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[254646] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[254846] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[255046] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[255256] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[255456] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[255666] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[255866] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[256066] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[256276] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[256476] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[256686] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[256886] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[257096] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[257296] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[257496] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[257706] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[257906] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[258116] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[258316] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[258516] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[258726] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[258926] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[259136] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[259336] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[259536] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[259746] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[259946] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[260156] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[260356] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[260556] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[260766] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[260966] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[261176] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[261376] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[261586] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[261786] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[261986] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[262196] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[262396] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[262606] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[262806] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[263006] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[263216] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[263416] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[263626] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[263826] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[264026] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[264236] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[264436] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[264646] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[264846] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[265046] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[265256] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[265456] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[265666] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[265866] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[266066] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[266276] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[266476] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[266686] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[266886] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[267086] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[267296] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[267496] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[267706] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[267906] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[268116] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[268316] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[268516] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[268726] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[268926] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[269136] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[269336] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[269536] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[269746] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[269946] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[270156] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[270356] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[270556] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[270766] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[270966] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[271176] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[271376] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[271576] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[271786] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[271986] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[272196] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[272396] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[272596] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[272806] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[273006] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[273216] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[273416] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[273626] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[273826] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[274026] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[274236] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[274436] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[274646] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[274846] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[275046] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[275256] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[275456] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[275666] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[275866] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[276066] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[276276] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[276476] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[276686] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[276886] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[277086] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[277296] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[277496] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[277706] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[277906] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[278116] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[278316] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[278516] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[278726] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[278926] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[279136] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[279336] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[279536] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[279746] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[279946] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[280156] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[280356] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[280556] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[280766] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[280966] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[281176] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[281376] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[281576] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[281786] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[281986] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[282196] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[282396] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[282596] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[282806] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[283006] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[283216] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[283416] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[283616] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[283826] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[284026] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[284236] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[284436] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[284636] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[284846] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[285046] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[285256] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[285456] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[285666] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[285866] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[286066] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[286276] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[286476] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[286686] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[286886] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[287086] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[287296] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[287496] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[287706] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[287906] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[288106] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[288316] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[288516] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[288726] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[288926] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[289126] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[289336] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[289536] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[289746] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[289946] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[290156] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[290356] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[290556] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[290766] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[290966] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[291176] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[291376] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[291576] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[291786] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[291986] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[292196] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[292396] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[292596] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[292806] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[293006] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[293216] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[293416] [TAILFIN] TEST ctrl=0 hw=1 sat=0 q=275.0 pwm=1500,1500,1500,1500
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[3220] [INIT] HELLO_GROUND
+[3220] [INIT] RENEWAL 20261122: tailfin PID + BIN logging
+[3220] [MODE] BENCH: tailfin q=275Pa/vz bypass; LAUNCH required; FSM/chute ON
+[3220] [INIT] Sensor check (baro retry up to 10s, UART 2s)...
+[5246] [INIT] Baro BMP390 OK (I2C 0x76)
+[5246] [INIT] IMU OK (205/206 lines valid, 102 Hz)
+[5246] [INIT] GNSS OK (56 ubx frames, ~28Hz, fix=no)
+[5246] [INIT] Sensor summary: baro=OK imu=OK gnss=OK servo=n/a
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[WARN] IPC frame rejected (checksum) - inter-core byte loss
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[9245] [CAL] IMU gyro zero (5s) - KEEP STILL
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[13245] [CAL] IMU gyro zero done
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[14245] [ZERO] IMU pos/vel reset
+[14745] [CAL] IMU magnetometer (15s) - ROTATE ALL DIRECTIONS
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[30745] [CAL] IMU magnetometer done (resp: none)
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[SD] CHECKING n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] CHECKING n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[3230] [INIT] HELLO_GROUND
+[3230] [INIT] Sensor check (baro retry up to 10s, UART 2s)...
+[5256] [INIT] Baro BMP390 OK (I2C 0x76)
+[5256] [INIT] IMU OK (205/206 lines valid, 102 Hz)
+[5256] [INIT] GNSS OK (57 ubx frames, ~28Hz, fix=no)
+[5256] [INIT] Sensor summary: baro=OK imu=OK gnss=OK servo=n/a
+[5256] [TEST] Servo sweep: lock120-open0-lock120
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[8255] [TEST] Servo sweep OK
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[9255] [CAL] IMU gyro zero (5s) - KEEP STILL
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[13255] [CAL] IMU gyro zero done
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[14255] [ZERO] IMU pos/vel reset
+[14755] [CAL] IMU magnetometer (15s) - ROTATE ALL DIRECTIONS
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] IDLE n=0 bytes=0 drop=0 file=-1 stop=none
+[QSPI] STARTING n=0 bytes=0 drop=0 file=-1 stop=none
+[QSPI] ARMED n=0 bytes=8 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] ARMED n=0 bytes=72 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] ARMED n=0 bytes=136 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] ARMED n=0 bytes=200 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] ARMED n=0 bytes=264 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] ARMED n=0 bytes=328 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] ARMED n=0 bytes=392 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] ARMED n=0 bytes=456 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] ARMED n=0 bytes=520 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] ARMED n=0 bytes=584 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] ARMED n=0 bytes=648 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] ARMED n=0 bytes=712 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[QSPI] ARMED n=0 bytes=776 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[30755] [CAL] IMU magnetometer done (resp: none)
+[QSPI] ARMED n=0 bytes=896 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/0 file=-1
+[31758] [ZERO] Baro ground reference (6s)...
+[QSPI] ARMED n=0 bytes=1012 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/1 file=-1
+[QSPI] ARMED n=0 bytes=1076 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/33 file=-1
+[QSPI] ARMED n=0 bytes=3286 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/79 file=-1
+[QSPI] ARMED n=0 bytes=6147 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/124 file=-1
+[QSPI] ARMED n=0 bytes=8986 drop=0 file=0 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/170 file=-1
+[QSPI] STOPPING n=0 bytes=11842 drop=0 file=0 stop=manual
+[QSPI] IDLE n=0 bytes=12375 drop=0 file=0 stop=manual
+[SD] ERROR n=0 bytes=0 age=0 drop=0/215 file=-1
+[QSPI] IDLE n=0 bytes=12375 drop=0 file=0 stop=manual
+[SD] ERROR n=0 bytes=0 age=0 drop=0/260 file=-1
+[38764] [ZERO] samples=273 reject=0 min=1016.84 max=1016.88 spread=0.04 hPa
+[38764] [ZERO] Ground reference set: 1016.86 hPa
+[QSPI] IDLE n=0 bytes=12375 drop=0 file=0 stop=manual
+[SD] ERROR n=0 bytes=0 age=0 drop=0/283 file=-1
+[QSPI] STARTING n=0 bytes=12375 drop=0 file=0 stop=none
+[0] [ZERO] mission clock start (boot +39764ms)
+[0] [STATE] PRELAUNCH
+[0] [MODE] QSPI SENSOR BENCH: actuator outputs disabled
+[3] [TAILFIN] OUTPUT DISABLED
+[QSPI] ARMED n=0 bytes=8 drop=0 file=1 stop=none
+[QSPI] RECORDING n=20 bytes=2062 drop=0 file=1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/293 file=-1
+[1005] [TAILFIN] OUTPUT DISABLED
+[QSPI] RECORDING n=106 bytes=11035 drop=0 file=1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/305 file=-1
+[1965] [ZERO] Baro cadence: n=100 mean=19.98ms OK
+[2005] [TAILFIN] OUTPUT DISABLED
+[QSPI] RECORDING n=194 bytes=20301 drop=0 file=1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/318 file=-1
+[3005] [TAILFIN] OUTPUT DISABLED
+[QSPI] RECORDING n=305 bytes=31867 drop=0 file=1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/330 file=-1
+[4005] [TAILFIN] OUTPUT DISABLED
+[QSPI] RECORDING n=395 bytes=41270 drop=0 file=1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=0/342 file=-1
+[5005] [TAILFIN] OUTPUT DISABLED
+[QSPI] RECORDING n=494 bytes=51609 drop=0 file=1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=28/354 file=-1
+[6005] [TAILFIN] OUTPUT DISABLED
+[QSPI] RECORDING n=574 bytes=59940 drop=0 file=1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=126/366 file=-1
+[7005] [TAILFIN] OUTPUT DISABLED
+[QSPI] RECORDING n=678 bytes=70829 drop=0 file=1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=224/378 file=-1
+[8005] [TAILFIN] OUTPUT DISABLED
+[QSPI] RECORDING n=787 bytes=82203 drop=0 file=1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=322/390 file=-1
+[9005] [TAILFIN] OUTPUT DISABLED
+[QSPI] RECORDING n=886 bytes=92544 drop=0 file=1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=420/402 file=-1
+[10005] [TAILFIN] OUTPUT DISABLED
+[QSPI] RECORDING n=974 bytes=101755 drop=0 file=1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=518/414 file=-1
+[11005] [TAILFIN] OUTPUT DISABLED
+[QSPI] RECORDING n=1078 bytes=112708 drop=0 file=1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=616/426 file=-1
+[12005] [TAILFIN] OUTPUT DISABLED
+[QSPI] RECORDING n=1178 bytes=123207 drop=0 file=1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=714/438 file=-1
+[13005] [TAILFIN] OUTPUT DISABLED
+[QSPI] RECORDING n=1282 bytes=134163 drop=0 file=1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=812/450 file=-1
+[14005] [TAILFIN] OUTPUT DISABLED
+[QSPI] RECORDING n=1371 bytes=143526 drop=0 file=1 stop=none
+[SD] ERROR n=0 bytes=0 age=0 drop=910/462 file=-1
+[QSPI] STOPPING n=1430 bytes=149772 drop=0 file=1 stop=manual
+[QSPI] IDLE n=1442 bytes=151045 drop=0 file=1 stop=manual
+[15005] [TAILFIN] OUTPUT DISABLED
+[SD] ERROR n=0 bytes=0 age=0 drop=1008/474 file=-1
+[QSPI] IDLE n=1442 bytes=151045 drop=0 file=1 stop=manual
+[16005] [TAILFIN] OUTPUT DISABLED
+[SD] ERROR n=0 bytes=0 age=0 drop=1106/486 file=-1
+[QSPI] IDLE n=1442 bytes=151045 drop=0 file=1 stop=manual
+[17005] [TAILFIN] OUTPUT DISABLED
+[SD] ERROR n=0 bytes=0 age=0 drop=1204/498 file=-1
+[QSPI] IDLE n=1442 bytes=151045 drop=0 file=1 stop=manual
+[18005] [TAILFIN] OUTPUT DISABLED
+[SD] ERROR n=0 bytes=0 age=0 drop=1302/510 file=-1
+[QSPI] IDLE n=1442 bytes=151045 drop=0 file=1 stop=manual
+[19005] [TAILFIN] OUTPUT DISABLED
+[SD] ERROR n=0 bytes=0 age=0 drop=1400/522 file=-1
+[QSPI] IDLE n=1442 bytes=151045 drop=0 file=1 stop=manual
+[20015] [TAILFIN] OUTPUT DISABLED
+[SD] ERROR n=0 bytes=0 age=0 drop=1498/534 file=-1

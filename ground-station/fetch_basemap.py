@@ -46,6 +46,12 @@ SITES = {
         "lon": 127.211472,       # 127°12'41.3"E
         "label": "고흥만 항공센터",
     },
+    # Center of the POSTECH map used by the November 2026 station.
+    "postech": {
+        "lat": 36.0210304,
+        "lon": 129.3213501,
+        "label": "POSTECH",
+    },
     "site2": {
         "lat": 36.013800,
         "lon": 129.322200,

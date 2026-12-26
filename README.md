@@ -9,6 +9,27 @@ and replays the onboard records after recovery.
 
 [System architecture](#system-architecture) · [Flight archive](#flight-archive) · [Replay a flight](#replay-a-flight) · [Build the firmware](#build-the-firmware) · [Software reference](#software-reference)
 
+## Start on a new computer
+
+On Windows with 64-bit Python 3.13 installed, double-click **start.cmd**.
+On other desktops with Python, venv and OpenGL support, run **python3 start.py**
+from the repository root. The launcher installs the ground station packages in
+`ground-station/.venv` on the first run. Keep the internet connection available
+during setup. Later runs reuse the environment and can start offline.
+
+| From the repository root | Result |
+|---|---|
+| `python start.py` | Open the ground station. No board or radio is needed for replay. |
+| `python start.py --check` | Load the UI offscreen, verify the archived files and read the replay frames. |
+| `python start.py --build` | Set up PlatformIO in `flight-computer/.venv` and compile both cores without uploading. The first build needs internet access. |
+
+For a short replay, choose **OPEN LOG** and select
+[`qspi_001.bin`](ground-station/logs/20261126_qspi_bench/qspi_001.bin)
+from the [November 26 bench test](ground-station/logs/20261126_qspi_bench/README.md).
+For the November 27 flight use [Flight 006](#replay-a-flight). The grid works
+offline immediately. Optional [satellite imagery](ground-station/README.md#prepare-offline-maps)
+is stored locally on each computer.
+
 ## System architecture
 
 ```mermaid
@@ -68,8 +89,8 @@ the firmware flown.
 
 ## Replay a flight
 
-The ground station can replay a flight without a board or radio. From the
-repository root, run the following commands in a Python virtual environment.
+Open the ground station with the [launcher](#start-on-a-new-computer).
+To use an existing Python environment instead, run these commands from the repository root.
 
 ```bash
 python -m pip install -r ground-station/requirements.txt
