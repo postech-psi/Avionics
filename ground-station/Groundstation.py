@@ -2154,6 +2154,8 @@ class LogReplayer(threading.Thread):
                     delay = (frame["time"] - self.previous) / max(self.speed, 0.01)
                     if 0 < delay < 5.0:
                         time.sleep(delay)
+                if not self.running:
+                    return
                 self.previous = frame["time"]
 
                 for event in frame.get("_events_before", ()):
@@ -2172,7 +2174,8 @@ class LogReplayer(threading.Thread):
                 self.signals.replay_progress.emit(self.index + 1, len(self.frames))
                 self.index += 1
         finally:
-            self.signals.replay_progress.emit(len(self.frames), len(self.frames))
+            if self.running and self.index < len(self.frames):
+                self.signals.replay_progress.emit(len(self.frames), len(self.frames))
 
 
 # === One-window ground station ===
@@ -2587,6 +2590,10 @@ class GroundStationWindow(QtWidgets.QMainWindow):
         self.plot_panel.seek_slider.setEnabled(False)
         self.connect_button.setEnabled(True)
         if was_running and not self._connected:
+            self.health_panel.replay_mode = False
+            self.health_panel.reset()
+            self.health_panel.sd_monitor.disconnected = True
+            self.health_panel.render_sd_status()
             self._connection_text = "DISCONNECTED"
             self._style_connection()
 
